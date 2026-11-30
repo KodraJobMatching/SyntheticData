@@ -37,5 +37,59 @@
     "civil_engineer": 1
   },
   "edge_case_count": 6,
-  "template_count": 35
+  "template_count": 35,
+  "jobs": {
+    "seed": 42,
+    "generator_version": "0.1",
+    "count": 150,
+    "version_count": 160,
+    "schema": "job_m2.json",
+    "by_category": {
+      "mobility": 54,
+      "office": 57,
+      "both": 39
+    },
+    "by_status": {
+      "published": 118,
+      "paused": 13,
+      "closed": 12,
+      "archived": 7
+    },
+    "by_template": {
+      "electrician": 1,
+      "customer_service_representative": 12,
+      "nurse": 4,
+      "bookkeeper": 4,
+      "office_clerk": 4,
+      "refrigeration_technician": 4,
+      "accountant": 5,
+      "welder": 5,
+      "sewing_machinist": 2,
+      "primary_school_teacher": 5,
+      "construction_painter": 5,
+      "cook": 7,
+      "electrical_engineer": 7,
+      "secondary_school_teacher": 4,
+      "chef": 3,
+      "tailor": 2,
+      "plumber": 10,
+      "sales_assistant": 6,
+      "waiter": 6,
+      "building_construction_worker": 3,
+      "decorative_painter": 3,
+      "computer_scientist": 4,
+      "lawyer": 2,
+      "mechanical_engineer": 6,
+      "administrative_assistant": 3,
+      "pharmacist": 3,
+      "butcher": 4,
+      "road_construction_worker": 6,
+      "dental_practitioner": 4,
+      "cashier": 4,
+      "receptionist": 4,
+      "civil_engineer": 2,
+      "software_developer": 3,
+      "data_entry_clerk": 3
+    }
+  }
 }

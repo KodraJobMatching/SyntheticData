@@ -1,0 +1,389 @@
+{
+  "schema_version": "0.2",
+  "candidate_id": "cand_0114",
+  "job_category": "office",
+  "disability": "Above-knee amputation",
+  "skills": [
+    {
+      "name": "communicate with customers",
+      "level": 1
+    },
+    {
+      "name": "use different communication channels",
+      "level": 1
+    },
+    {
+      "name": "keep records of customer interaction",
+      "level": 1
+    },
+    {
+      "name": "use spreadsheets software",
+      "level": 1
+    }
+  ],
+  "cv_text": {
+    "summary": "Trainee Office Clerk: 6 months of hands-on work in mail handling and records management. Track record includes about 50 records maintained per week; 50 customer letters per month. Key skills: communicate with customers and use different communication channels.",
+    "experience": "Trainee Office Clerk | 6 months\nGovernment office, about 640 employees; team of 5\n- Maintained about 50 log and customer records per week, with 94% accuracy in internal audits\n- Prepared 50 customer letters and notices per month, each sent within 4 working days of the request\nSkills used: use different communication channels, communicate with customers, keep records of customer interaction, use spreadsheets software",
+    "projects": null,
+    "awards": null
+  },
+  "capabilities": [
+    {
+      "item_code": "OF01",
+      "value": 182,
+      "unit": "minutes",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF02",
+      "value": 7.5,
+      "unit": "hours",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF03",
+      "value": 6,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF04",
+      "value": 12,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF05",
+      "value": 30,
+      "unit": "m",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF06",
+      "value": 17,
+      "unit": "minutes",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF07",
+      "value": 6,
+      "unit": "/6",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF08",
+      "value": 29,
+      "unit": "steps",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF09",
+      "value": 102,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF10",
+      "value": 76,
+      "unit": "words/min",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF11",
+      "value": 10,
+      "unit": "/12",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF12",
+      "value": 107,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF13",
+      "value": 19,
+      "unit": "/20",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF14",
+      "value": null
+    },
+    {
+      "item_code": "OF15",
+      "value": 50,
+      "unit": "minutes",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF16",
+      "value": 80,
+      "unit": "words/3min",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF17",
+      "value": null
+    },
+    {
+      "item_code": "OF18",
+      "value": 75,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF19",
+      "value": 50,
+      "unit": "seconds",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF20",
+      "value": 6,
+      "unit": "/10",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF21",
+      "value": 17,
+      "unit": "seconds",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF22",
+      "value": 3,
+      "unit": "/5",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF23",
+      "value": 17,
+      "unit": "/20",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF24",
+      "value": 10,
+      "unit": "/20",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF25",
+      "value": 8,
+      "unit": "/10",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF26",
+      "value": 7,
+      "unit": "/10",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF27",
+      "value": 216,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF28",
+      "value": 4,
+      "unit": "/5",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF29",
+      "value": 9,
+      "unit": "msgs/15min",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF30",
+      "value": null
+    },
+    {
+      "item_code": "OF31",
+      "value": 27,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF32",
+      "value": 8,
+      "unit": "minutes",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF33",
+      "value": 5,
+      "unit": "attempts",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF34",
+      "value": 25,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "WH_D1_1",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D1_2",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D1_3",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D1_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_6",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D2_1",
+      "score": 2
+    },
+    {
+      "item_code": "WH_D2_2",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D2_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D2_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D3_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D3_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D3_3",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D3_4",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D4_1",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D4_2",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D4_3",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D4_4",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_3",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_5",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D5_6",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D5_7",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_8",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_1",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_6",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_7",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_8",
+      "score": 3
+    }
+  ],
+  "input_methods": [
+    "keyboard",
+    "pointer",
+    "touch"
+  ],
+  "usable_formats": [
+    "visual"
+  ],
+  "communication_channels": [
+    "spoken",
+    "written"
+  ],
+  "at_needs": [
+    "prosthetic_limb"
+  ],
+  "preferences": {
+    "remote": false,
+    "location": "Cairo"
+  }
+}

@@ -1,0 +1,3251 @@
+{
+  "seed": 42,
+  "anonymous": false,
+  "candidates": {
+    "cand_0001": {
+      "name": "Youssef Lotfy",
+      "email": "youssef.lotfy1@example.com",
+      "phone": "+20 10 5735 6866",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0002": {
+      "name": "Ibrahim Khalil",
+      "email": "ibrahim.khalil2@example.com",
+      "phone": "+20 12 4083 2986",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0003": {
+      "name": "Walid Hassan",
+      "email": "walid.hassan3@example.com",
+      "phone": "+20 15 5590 9442",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0004": {
+      "name": "Hanan Saad",
+      "email": "hanan.saad4@example.com",
+      "phone": "+20 12 5927 3756",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0005": {
+      "name": "Mariam Metwally",
+      "email": "mariam.metwally5@example.com",
+      "phone": "+20 12 6630 0041",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0006": {
+      "name": "Hassan Nasser",
+      "email": "hassan.nasser6@example.com",
+      "phone": "+20 15 0338 9755",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0007": {
+      "name": "Ali Ibrahim",
+      "email": "ali.ibrahim7@example.com",
+      "phone": "+20 12 1093 9655",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0008": {
+      "name": "Amira Kamel",
+      "email": "amira.kamel8@example.com",
+      "phone": "+20 15 1790 8520",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0009": {
+      "name": "Tarek Zaki",
+      "email": "tarek.zaki9@example.com",
+      "phone": "+20 10 7723 9819",
+      "style": "classic",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0010": {
+      "name": "Youssef Zaki",
+      "email": "youssef.zaki10@example.com",
+      "phone": "+20 15 6556 8642",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0011": {
+      "name": "Karim Ragab",
+      "email": "karim.ragab11@example.com",
+      "phone": "+20 10 4517 0556",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0012": {
+      "name": "Aya Mahmoud",
+      "email": "aya.mahmoud12@example.com",
+      "phone": "+20 12 8331 9832",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0013": {
+      "name": "Mahmoud Saad",
+      "email": "mahmoud.saad13@example.com",
+      "phone": "+20 15 1243 9720",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0014": {
+      "name": "Khaled Morsi",
+      "email": "khaled.morsi14@example.com",
+      "phone": "+20 12 0017 7990",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0015": {
+      "name": "Sara Gaber",
+      "email": "sara.gaber15@example.com",
+      "phone": "+20 12 6587 8723",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0016": {
+      "name": "Adel Hassan",
+      "email": "adel.hassan16@example.com",
+      "phone": "+20 11 9513 3758",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0017": {
+      "name": "Adel Ragab",
+      "email": "adel.ragab17@example.com",
+      "phone": "+20 11 8404 0114",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0018": {
+      "name": "Nour Soliman",
+      "email": "nour.soliman18@example.com",
+      "phone": "+20 12 9011 3085",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0019": {
+      "name": "Ayman Morsi",
+      "email": "ayman.morsi19@example.com",
+      "phone": "+20 10 4079 5214",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0020": {
+      "name": "Adel Abdelrahman",
+      "email": "adel.abdelrahman20@example.com",
+      "phone": "+20 10 7405 3427",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0021": {
+      "name": "Aya Eid",
+      "email": "aya.eid21@example.com",
+      "phone": "+20 10 7997 4181",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0022": {
+      "name": "Adel Nasser",
+      "email": "adel.nasser22@example.com",
+      "phone": "+20 12 6485 2377",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0023": {
+      "name": "Mohamed Khalil",
+      "email": "mohamed.khalil23@example.com",
+      "phone": "+20 12 6363 8155",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0024": {
+      "name": "Nour Nasser",
+      "email": "nour.nasser24@example.com",
+      "phone": "+20 15 9500 8979",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0025": {
+      "name": "Tarek Lotfy",
+      "email": "tarek.lotfy25@example.com",
+      "phone": "+20 10 8817 2726",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0026": {
+      "name": "Tarek Ibrahim",
+      "email": "tarek.ibrahim26@example.com",
+      "phone": "+20 15 7075 1773",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0027": {
+      "name": "Yasmin Morsi",
+      "email": "yasmin.morsi27@example.com",
+      "phone": "+20 10 9782 0824",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0028": {
+      "name": "Essam Eid",
+      "email": "essam.eid28@example.com",
+      "phone": "+20 10 2698 9518",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0029": {
+      "name": "Doaa Ragab",
+      "email": "doaa.ragab29@example.com",
+      "phone": "+20 11 0033 4711",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0030": {
+      "name": "Mahmoud Hassan",
+      "email": "mahmoud.hassan30@example.com",
+      "phone": "+20 10 2295 9096",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0031": {
+      "name": "Ibrahim Gaber",
+      "email": "ibrahim.gaber31@example.com",
+      "phone": "+20 12 5174 6630",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0032": {
+      "name": "Omar Morsi",
+      "email": "omar.morsi32@example.com",
+      "phone": "+20 15 9536 4408",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0033": {
+      "name": "Youssef Hassan",
+      "email": "youssef.hassan33@example.com",
+      "phone": "+20 12 0806 8738",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0034": {
+      "name": "Tarek Abdelaziz",
+      "email": "tarek.abdelaziz34@example.com",
+      "phone": "+20 10 7145 9275",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0035": {
+      "name": "Mahmoud Kamel",
+      "email": "mahmoud.kamel35@example.com",
+      "phone": "+20 12 6710 6911",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0036": {
+      "name": "Aya Ibrahim",
+      "email": "aya.ibrahim36@example.com",
+      "phone": "+20 12 2535 7709",
+      "style": "compact",
+      "sections": [
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0037": {
+      "name": "Sherif Soliman",
+      "email": "sherif.soliman37@example.com",
+      "phone": "+20 11 2156 6146",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0038": {
+      "name": "Mohamed Metwally",
+      "email": "mohamed.metwally38@example.com",
+      "phone": "+20 12 6977 3407",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0039": {
+      "name": "Ayman Saad",
+      "email": "ayman.saad39@example.com",
+      "phone": "+20 11 9864 1934",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0040": {
+      "name": "Dina Eid",
+      "email": "dina.eid40@example.com",
+      "phone": "+20 12 6516 2634",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0041": {
+      "name": "Walid Eid",
+      "email": "walid.eid41@example.com",
+      "phone": "+20 15 0380 2850",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0042": {
+      "name": "Mona Gaber",
+      "email": "mona.gaber42@example.com",
+      "phone": "+20 12 7583 7812",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0043": {
+      "name": "Marwa Shaker",
+      "email": "marwa.shaker43@example.com",
+      "phone": "+20 10 5920 3586",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0044": {
+      "name": "Yasmin Lotfy",
+      "email": "yasmin.lotfy44@example.com",
+      "phone": "+20 11 0959 9443",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0045": {
+      "name": "Ali Kamel",
+      "email": "ali.kamel45@example.com",
+      "phone": "+20 15 1475 1225",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0046": {
+      "name": "Sherif Gaber",
+      "email": "sherif.gaber46@example.com",
+      "phone": "+20 10 5327 8436",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0047": {
+      "name": "Mohamed Eid",
+      "email": "mohamed.eid47@example.com",
+      "phone": "+20 15 2458 3358",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0048": {
+      "name": "Yasmin Amer",
+      "email": "yasmin.amer48@example.com",
+      "phone": "+20 15 5999 7666",
+      "style": "classic",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0049": {
+      "name": "Mohamed Badawi",
+      "email": "mohamed.badawi49@example.com",
+      "phone": "+20 11 9723 5400",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0050": {
+      "name": "Hassan Khalil",
+      "email": "hassan.khalil50@example.com",
+      "phone": "+20 12 6840 1910",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0051": {
+      "name": "Nour Ibrahim",
+      "email": "nour.ibrahim51@example.com",
+      "phone": "+20 12 0511 7507",
+      "style": "compact",
+      "sections": [
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0052": {
+      "name": "Amr Metwally",
+      "email": "amr.metwally52@example.com",
+      "phone": "+20 12 0103 3742",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0053": {
+      "name": "Adel Fathy",
+      "email": "adel.fathy53@example.com",
+      "phone": "+20 15 7881 3130",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0054": {
+      "name": "Nada Fahmy",
+      "email": "nada.fahmy54@example.com",
+      "phone": "+20 15 0460 9377",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0055": {
+      "name": "Fatma Saad",
+      "email": "fatma.saad55@example.com",
+      "phone": "+20 12 0194 7399",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0056": {
+      "name": "Youssef Fahmy",
+      "email": "youssef.fahmy56@example.com",
+      "phone": "+20 15 3639 1649",
+      "style": "compact",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0057": {
+      "name": "Esraa Ragab",
+      "email": "esraa.ragab57@example.com",
+      "phone": "+20 15 9162 7030",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0058": {
+      "name": "Hassan Ragab",
+      "email": "hassan.ragab58@example.com",
+      "phone": "+20 15 8530 0053",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0059": {
+      "name": "Shaimaa Abdelrahman",
+      "email": "shaimaa.abdelrahman59@example.com",
+      "phone": "+20 10 7764 1935",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0060": {
+      "name": "Amr Hassan",
+      "email": "amr.hassan60@example.com",
+      "phone": "+20 11 5877 2115",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0061": {
+      "name": "Mahmoud Hassan",
+      "email": "mahmoud.hassan61@example.com",
+      "phone": "+20 10 7918 2735",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0062": {
+      "name": "Fatma Kamel",
+      "email": "fatma.kamel62@example.com",
+      "phone": "+20 11 1599 5916",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0063": {
+      "name": "Youssef Mahmoud",
+      "email": "youssef.mahmoud63@example.com",
+      "phone": "+20 11 9963 4124",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0064": {
+      "name": "Aya Helmy",
+      "email": "aya.helmy64@example.com",
+      "phone": "+20 10 4379 6737",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0065": {
+      "name": "Salma Salem",
+      "email": "salma.salem65@example.com",
+      "phone": "+20 10 3327 2926",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0066": {
+      "name": "Ayman Salem",
+      "email": "ayman.salem66@example.com",
+      "phone": "+20 10 2557 9583",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0067": {
+      "name": "Adel Fahmy",
+      "email": "adel.fahmy67@example.com",
+      "phone": "+20 15 1143 9908",
+      "style": "compact",
+      "sections": [
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0068": {
+      "name": "Doaa Abdelaziz",
+      "email": "doaa.abdelaziz68@example.com",
+      "phone": "+20 12 4628 7090",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0069": {
+      "name": "Sara Ibrahim",
+      "email": "sara.ibrahim69@example.com",
+      "phone": "+20 10 4574 2202",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0070": {
+      "name": "Sherif Zaki",
+      "email": "sherif.zaki70@example.com",
+      "phone": "+20 11 4491 8780",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0071": {
+      "name": "Walid Khalil",
+      "email": "walid.khalil71@example.com",
+      "phone": "+20 10 9993 3116",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0072": {
+      "name": "Hanan Salem",
+      "email": "hanan.salem72@example.com",
+      "phone": "+20 10 8002 2749",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0073": {
+      "name": "Hossam Sayed",
+      "email": "hossam.sayed73@example.com",
+      "phone": "+20 10 3372 6990",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0074": {
+      "name": "Nada Morsi",
+      "email": "nada.morsi74@example.com",
+      "phone": "+20 12 6574 9084",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0075": {
+      "name": "Sara Ibrahim",
+      "email": "sara.ibrahim75@example.com",
+      "phone": "+20 12 8929 5402",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0076": {
+      "name": "Sara Radwan",
+      "email": "sara.radwan76@example.com",
+      "phone": "+20 10 2066 0397",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0077": {
+      "name": "Nada Badawi",
+      "email": "nada.badawi77@example.com",
+      "phone": "+20 10 6193 6494",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0078": {
+      "name": "Amr Gaber",
+      "email": "amr.gaber78@example.com",
+      "phone": "+20 15 7968 9288",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0079": {
+      "name": "Reem Zaki",
+      "email": "reem.zaki79@example.com",
+      "phone": "+20 11 2668 6016",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0080": {
+      "name": "Sara Mahmoud",
+      "email": "sara.mahmoud80@example.com",
+      "phone": "+20 11 0062 9925",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0081": {
+      "name": "Hossam Soliman",
+      "email": "hossam.soliman81@example.com",
+      "phone": "+20 15 7158 0611",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0082": {
+      "name": "Ayman Ragab",
+      "email": "ayman.ragab82@example.com",
+      "phone": "+20 12 4073 8658",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0083": {
+      "name": "Mona Khalil",
+      "email": "mona.khalil83@example.com",
+      "phone": "+20 15 9072 6943",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0084": {
+      "name": "Shaimaa Nasser",
+      "email": "shaimaa.nasser84@example.com",
+      "phone": "+20 12 0643 2727",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0085": {
+      "name": "Walid Salem",
+      "email": "walid.salem85@example.com",
+      "phone": "+20 15 5102 8730",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0086": {
+      "name": "Sherif Eid",
+      "email": "sherif.eid86@example.com",
+      "phone": "+20 10 2043 8793",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0087": {
+      "name": "Marwa Metwally",
+      "email": "marwa.metwally87@example.com",
+      "phone": "+20 11 4328 4149",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0088": {
+      "name": "Khaled Abdelrahman",
+      "email": "khaled.abdelrahman88@example.com",
+      "phone": "+20 11 3446 9636",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0089": {
+      "name": "Ibrahim Younis",
+      "email": "ibrahim.younis89@example.com",
+      "phone": "+20 15 9599 9051",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0090": {
+      "name": "Ibrahim Morsi",
+      "email": "ibrahim.morsi90@example.com",
+      "phone": "+20 10 1802 3047",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0091": {
+      "name": "Yasmin Khalil",
+      "email": "yasmin.khalil91@example.com",
+      "phone": "+20 12 5034 6242",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0092": {
+      "name": "Sara Eid",
+      "email": "sara.eid92@example.com",
+      "phone": "+20 15 1356 4174",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0093": {
+      "name": "Reem Badawi",
+      "email": "reem.badawi93@example.com",
+      "phone": "+20 15 8370 7802",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0094": {
+      "name": "Adel Abdelaziz",
+      "email": "adel.abdelaziz94@example.com",
+      "phone": "+20 12 6960 7203",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0095": {
+      "name": "Karim Mansour",
+      "email": "karim.mansour95@example.com",
+      "phone": "+20 10 2078 6207",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0096": {
+      "name": "Sherif Sayed",
+      "email": "sherif.sayed96@example.com",
+      "phone": "+20 11 7238 6334",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0097": {
+      "name": "Hossam Salem",
+      "email": "hossam.salem97@example.com",
+      "phone": "+20 10 0138 1137",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0098": {
+      "name": "Mahmoud Fahmy",
+      "email": "mahmoud.fahmy98@example.com",
+      "phone": "+20 11 2213 3014",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0099": {
+      "name": "Reem Younis",
+      "email": "reem.younis99@example.com",
+      "phone": "+20 10 4805 3479",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0100": {
+      "name": "Sara Fahmy",
+      "email": "sara.fahmy100@example.com",
+      "phone": "+20 11 6628 0339",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0101": {
+      "name": "Doaa Abdelrahman",
+      "email": "doaa.abdelrahman101@example.com",
+      "phone": "+20 11 0801 8879",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0102": {
+      "name": "Tarek Zaki",
+      "email": "tarek.zaki102@example.com",
+      "phone": "+20 10 1539 4900",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0103": {
+      "name": "Marwa Morsi",
+      "email": "marwa.morsi103@example.com",
+      "phone": "+20 15 0690 3815",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0104": {
+      "name": "Fatma Younis",
+      "email": "fatma.younis104@example.com",
+      "phone": "+20 10 0061 2912",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0105": {
+      "name": "Doaa Gaber",
+      "email": "doaa.gaber105@example.com",
+      "phone": "+20 12 5864 2531",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0106": {
+      "name": "Dina Zaki",
+      "email": "dina.zaki106@example.com",
+      "phone": "+20 12 1493 2384",
+      "style": "classic",
+      "sections": [
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0107": {
+      "name": "Yasmin Soliman",
+      "email": "yasmin.soliman107@example.com",
+      "phone": "+20 12 5190 3990",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0108": {
+      "name": "Hanan Radwan",
+      "email": "hanan.radwan108@example.com",
+      "phone": "+20 11 2504 7032",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0109": {
+      "name": "Dina Morsi",
+      "email": "dina.morsi109@example.com",
+      "phone": "+20 10 2776 2262",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0110": {
+      "name": "Omar Farouk",
+      "email": "omar.farouk110@example.com",
+      "phone": "+20 12 3605 4520",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0111": {
+      "name": "Tarek Gaber",
+      "email": "tarek.gaber111@example.com",
+      "phone": "+20 12 7373 9758",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0112": {
+      "name": "Adel Gaber",
+      "email": "adel.gaber112@example.com",
+      "phone": "+20 11 8099 1070",
+      "style": "classic",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0113": {
+      "name": "Fatma Gaber",
+      "email": "fatma.gaber113@example.com",
+      "phone": "+20 11 5362 3942",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0114": {
+      "name": "Ahmed Abdelaziz",
+      "email": "ahmed.abdelaziz114@example.com",
+      "phone": "+20 10 0218 3067",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0115": {
+      "name": "Mariam Helmy",
+      "email": "mariam.helmy115@example.com",
+      "phone": "+20 15 6967 7523",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0116": {
+      "name": "Dina Khalil",
+      "email": "dina.khalil116@example.com",
+      "phone": "+20 11 0315 6308",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0117": {
+      "name": "Essam Badawi",
+      "email": "essam.badawi117@example.com",
+      "phone": "+20 10 4872 7365",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0118": {
+      "name": "Reem Ibrahim",
+      "email": "reem.ibrahim118@example.com",
+      "phone": "+20 11 6099 0054",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0119": {
+      "name": "Sherif Helmy",
+      "email": "sherif.helmy119@example.com",
+      "phone": "+20 11 0759 3406",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0120": {
+      "name": "Rania Badawi",
+      "email": "rania.badawi120@example.com",
+      "phone": "+20 15 7480 8410",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0121": {
+      "name": "Mahmoud Ragab",
+      "email": "mahmoud.ragab121@example.com",
+      "phone": "+20 15 1804 4155",
+      "style": "classic",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0122": {
+      "name": "Heba Morsi",
+      "email": "heba.morsi122@example.com",
+      "phone": "+20 10 2576 9562",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0123": {
+      "name": "Walid Sayed",
+      "email": "walid.sayed123@example.com",
+      "phone": "+20 10 9503 8692",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0124": {
+      "name": "Mariam Amer",
+      "email": "mariam.amer124@example.com",
+      "phone": "+20 12 2055 2034",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0125": {
+      "name": "Nour Soliman",
+      "email": "nour.soliman125@example.com",
+      "phone": "+20 15 2436 8410",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0126": {
+      "name": "Mohamed Radwan",
+      "email": "mohamed.radwan126@example.com",
+      "phone": "+20 11 8123 8735",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0127": {
+      "name": "Salma Lotfy",
+      "email": "salma.lotfy127@example.com",
+      "phone": "+20 11 8443 5443",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0128": {
+      "name": "Yasmin Abdelaziz",
+      "email": "yasmin.abdelaziz128@example.com",
+      "phone": "+20 10 5357 5170",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0129": {
+      "name": "Nada Ibrahim",
+      "email": "nada.ibrahim129@example.com",
+      "phone": "+20 12 5839 1345",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0130": {
+      "name": "Omar Abdelrahman",
+      "email": "omar.abdelrahman130@example.com",
+      "phone": "+20 11 8792 2901",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0131": {
+      "name": "Yasmin Younis",
+      "email": "yasmin.younis131@example.com",
+      "phone": "+20 10 2999 4774",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0132": {
+      "name": "Mahmoud Kamel",
+      "email": "mahmoud.kamel132@example.com",
+      "phone": "+20 15 0082 9044",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0133": {
+      "name": "Amira Younis",
+      "email": "amira.younis133@example.com",
+      "phone": "+20 12 0332 1710",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0134": {
+      "name": "Ali Abdelrahman",
+      "email": "ali.abdelrahman134@example.com",
+      "phone": "+20 11 4300 1611",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0135": {
+      "name": "Reem Radwan",
+      "email": "reem.radwan135@example.com",
+      "phone": "+20 11 8227 4751",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0136": {
+      "name": "Hossam Helmy",
+      "email": "hossam.helmy136@example.com",
+      "phone": "+20 11 0988 9856",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0137": {
+      "name": "Ali Khalil",
+      "email": "ali.khalil137@example.com",
+      "phone": "+20 11 1519 7802",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0138": {
+      "name": "Mohamed Kamel",
+      "email": "mohamed.kamel138@example.com",
+      "phone": "+20 12 7000 1776",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0139": {
+      "name": "Dina Morsi",
+      "email": "dina.morsi139@example.com",
+      "phone": "+20 11 7292 1088",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0140": {
+      "name": "Ahmed Gaber",
+      "email": "ahmed.gaber140@example.com",
+      "phone": "+20 10 2430 8282",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0141": {
+      "name": "Sherif Abdelaziz",
+      "email": "sherif.abdelaziz141@example.com",
+      "phone": "+20 10 0343 2927",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0142": {
+      "name": "Mostafa Ragab",
+      "email": "mostafa.ragab142@example.com",
+      "phone": "+20 10 4096 9719",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0143": {
+      "name": "Mona Radwan",
+      "email": "mona.radwan143@example.com",
+      "phone": "+20 15 4515 6667",
+      "style": "classic",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0144": {
+      "name": "Mahmoud Fathy",
+      "email": "mahmoud.fathy144@example.com",
+      "phone": "+20 12 5423 3901",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0145": {
+      "name": "Nour Nasser",
+      "email": "nour.nasser145@example.com",
+      "phone": "+20 15 0619 1025",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0146": {
+      "name": "Esraa Farouk",
+      "email": "esraa.farouk146@example.com",
+      "phone": "+20 15 2487 8153",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0147": {
+      "name": "Reem Younis",
+      "email": "reem.younis147@example.com",
+      "phone": "+20 10 7593 8401",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0148": {
+      "name": "Mahmoud Kamel",
+      "email": "mahmoud.kamel148@example.com",
+      "phone": "+20 15 1561 6817",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0149": {
+      "name": "Tarek Zaki",
+      "email": "tarek.zaki149@example.com",
+      "phone": "+20 12 8524 0020",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0150": {
+      "name": "Ibrahim Metwally",
+      "email": "ibrahim.metwally150@example.com",
+      "phone": "+20 15 3600 7788",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0151": {
+      "name": "Shaimaa Khalil",
+      "email": "shaimaa.khalil151@example.com",
+      "phone": "+20 15 0503 0112",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0152": {
+      "name": "Marwa Eid",
+      "email": "marwa.eid152@example.com",
+      "phone": "+20 15 8912 7774",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0153": {
+      "name": "Walid Morsi",
+      "email": "walid.morsi153@example.com",
+      "phone": "+20 15 0477 6922",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0154": {
+      "name": "Nada Amer",
+      "email": "nada.amer154@example.com",
+      "phone": "+20 10 0375 6840",
+      "style": "classic",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0155": {
+      "name": "Sara Fathy",
+      "email": "sara.fathy155@example.com",
+      "phone": "+20 11 4582 7532",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0156": {
+      "name": "Shaimaa Soliman",
+      "email": "shaimaa.soliman156@example.com",
+      "phone": "+20 10 7199 5235",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0157": {
+      "name": "Sherif Gaber",
+      "email": "sherif.gaber157@example.com",
+      "phone": "+20 10 6349 6165",
+      "style": "classic",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0158": {
+      "name": "Salma Fahmy",
+      "email": "salma.fahmy158@example.com",
+      "phone": "+20 10 8720 6706",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0159": {
+      "name": "Marwa Amer",
+      "email": "marwa.amer159@example.com",
+      "phone": "+20 11 7947 1569",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0160": {
+      "name": "Sherif Salem",
+      "email": "sherif.salem160@example.com",
+      "phone": "+20 12 7355 3744",
+      "style": "compact",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0161": {
+      "name": "Nour Farouk",
+      "email": "nour.farouk161@example.com",
+      "phone": "+20 11 3458 5780",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0162": {
+      "name": "Mohamed Soliman",
+      "email": "mohamed.soliman162@example.com",
+      "phone": "+20 11 3824 0780",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0163": {
+      "name": "Sherif Radwan",
+      "email": "sherif.radwan163@example.com",
+      "phone": "+20 10 9005 2589",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0164": {
+      "name": "Mona Metwally",
+      "email": "mona.metwally164@example.com",
+      "phone": "+20 11 5790 6816",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0165": {
+      "name": "Ahmed Sayed",
+      "email": "ahmed.sayed165@example.com",
+      "phone": "+20 12 6835 2685",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0166": {
+      "name": "Rania Mahmoud",
+      "email": "rania.mahmoud166@example.com",
+      "phone": "+20 12 9469 9669",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0167": {
+      "name": "Sherif Lotfy",
+      "email": "sherif.lotfy167@example.com",
+      "phone": "+20 12 3178 3331",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0168": {
+      "name": "Marwa Radwan",
+      "email": "marwa.radwan168@example.com",
+      "phone": "+20 12 9756 8840",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0169": {
+      "name": "Heba Fathy",
+      "email": "heba.fathy169@example.com",
+      "phone": "+20 11 8291 3742",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0170": {
+      "name": "Hanan Metwally",
+      "email": "hanan.metwally170@example.com",
+      "phone": "+20 12 9123 3590",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0171": {
+      "name": "Fatma Zaki",
+      "email": "fatma.zaki171@example.com",
+      "phone": "+20 10 5195 7028",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0172": {
+      "name": "Ayman Ibrahim",
+      "email": "ayman.ibrahim172@example.com",
+      "phone": "+20 11 9292 7572",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0173": {
+      "name": "Reem Helmy",
+      "email": "reem.helmy173@example.com",
+      "phone": "+20 11 0299 9322",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0174": {
+      "name": "Noha Sayed",
+      "email": "noha.sayed174@example.com",
+      "phone": "+20 10 3886 3013",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0175": {
+      "name": "Shaimaa Saad",
+      "email": "shaimaa.saad175@example.com",
+      "phone": "+20 10 5001 7027",
+      "style": "classic",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0176": {
+      "name": "Nada Salem",
+      "email": "nada.salem176@example.com",
+      "phone": "+20 11 9386 4062",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0177": {
+      "name": "Fatma Mansour",
+      "email": "fatma.mansour177@example.com",
+      "phone": "+20 10 7211 1713",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0178": {
+      "name": "Khaled Khalil",
+      "email": "khaled.khalil178@example.com",
+      "phone": "+20 12 0046 9440",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0179": {
+      "name": "Yasmin Farouk",
+      "email": "yasmin.farouk179@example.com",
+      "phone": "+20 10 5306 0016",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0180": {
+      "name": "Omar Morsi",
+      "email": "omar.morsi180@example.com",
+      "phone": "+20 10 6943 0209",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0181": {
+      "name": "Youssef Saad",
+      "email": "youssef.saad181@example.com",
+      "phone": "+20 11 4932 1089",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0182": {
+      "name": "Nour Metwally",
+      "email": "nour.metwally182@example.com",
+      "phone": "+20 12 4566 8459",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0183": {
+      "name": "Hanan Khalil",
+      "email": "hanan.khalil183@example.com",
+      "phone": "+20 12 0552 8756",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0184": {
+      "name": "Heba Metwally",
+      "email": "heba.metwally184@example.com",
+      "phone": "+20 15 0595 4471",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0185": {
+      "name": "Hanan Abdelaziz",
+      "email": "hanan.abdelaziz185@example.com",
+      "phone": "+20 15 8396 4933",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0186": {
+      "name": "Mostafa Saad",
+      "email": "mostafa.saad186@example.com",
+      "phone": "+20 10 2941 1110",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0187": {
+      "name": "Tarek Soliman",
+      "email": "tarek.soliman187@example.com",
+      "phone": "+20 11 3544 7303",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0188": {
+      "name": "Amr Hegazy",
+      "email": "amr.hegazy188@example.com",
+      "phone": "+20 12 1211 9249",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0189": {
+      "name": "Karim Lotfy",
+      "email": "karim.lotfy189@example.com",
+      "phone": "+20 11 9325 9136",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0190": {
+      "name": "Sara Helmy",
+      "email": "sara.helmy190@example.com",
+      "phone": "+20 12 6546 3899",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0191": {
+      "name": "Ahmed Younis",
+      "email": "ahmed.younis191@example.com",
+      "phone": "+20 11 5455 0329",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0192": {
+      "name": "Mohamed Hassan",
+      "email": "mohamed.hassan192@example.com",
+      "phone": "+20 11 6135 4407",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0193": {
+      "name": "Marwa Soliman",
+      "email": "marwa.soliman193@example.com",
+      "phone": "+20 12 2920 3408",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0194": {
+      "name": "Mona Farouk",
+      "email": "mona.farouk194@example.com",
+      "phone": "+20 15 4431 2995",
+      "style": "classic",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0195": {
+      "name": "Ali Fathy",
+      "email": "ali.fathy195@example.com",
+      "phone": "+20 10 8948 0254",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0196": {
+      "name": "Nada Gaber",
+      "email": "nada.gaber196@example.com",
+      "phone": "+20 11 0302 8890",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0197": {
+      "name": "Shaimaa Mansour",
+      "email": "shaimaa.mansour197@example.com",
+      "phone": "+20 11 3281 9231",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0198": {
+      "name": "Ali Lotfy",
+      "email": "ali.lotfy198@example.com",
+      "phone": "+20 15 2135 0400",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0199": {
+      "name": "Marwa Salem",
+      "email": "marwa.salem199@example.com",
+      "phone": "+20 11 2879 3244",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0200": {
+      "name": "Hossam Helmy",
+      "email": "hossam.helmy200@example.com",
+      "phone": "+20 11 4354 8704",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0201": {
+      "name": "Mona Khalil",
+      "email": "mona.khalil201@example.com",
+      "phone": "+20 15 2205 1680",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0202": {
+      "name": "Dina Farouk",
+      "email": "dina.farouk202@example.com",
+      "phone": "+20 11 0468 5880",
+      "style": "modern",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0203": {
+      "name": "Sherif Fathy",
+      "email": "sherif.fathy203@example.com",
+      "phone": "+20 15 7291 1393",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0204": {
+      "name": "Mona Khalil",
+      "email": "mona.khalil204@example.com",
+      "phone": "+20 12 5740 9869",
+      "style": "classic",
+      "sections": [
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0205": {
+      "name": "Amira Metwally",
+      "email": "amira.metwally205@example.com",
+      "phone": "+20 10 6018 6374",
+      "style": "classic",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0206": {
+      "name": "Heba Fahmy",
+      "email": "heba.fahmy206@example.com",
+      "phone": "+20 10 3601 0580",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0207": {
+      "name": "Esraa Abdelrahman",
+      "email": "esraa.abdelrahman207@example.com",
+      "phone": "+20 12 3065 0246",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0208": {
+      "name": "Hassan Nasser",
+      "email": "hassan.nasser208@example.com",
+      "phone": "+20 11 5846 9469",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0209": {
+      "name": "Mahmoud Saad",
+      "email": "mahmoud.saad209@example.com",
+      "phone": "+20 11 6241 9231",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0210": {
+      "name": "Esraa Khalil",
+      "email": "esraa.khalil210@example.com",
+      "phone": "+20 15 4290 3936",
+      "style": "compact",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0211": {
+      "name": "Khaled Hassan",
+      "email": "khaled.hassan211@example.com",
+      "phone": "+20 11 3309 8254",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0212": {
+      "name": "Rania Radwan",
+      "email": "rania.radwan212@example.com",
+      "phone": "+20 11 1670 8626",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0213": {
+      "name": "Youssef Shaker",
+      "email": "youssef.shaker213@example.com",
+      "phone": "+20 15 3349 7190",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0214": {
+      "name": "Nour Salem",
+      "email": "nour.salem214@example.com",
+      "phone": "+20 15 5319 4978",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0215": {
+      "name": "Nada Fahmy",
+      "email": "nada.fahmy215@example.com",
+      "phone": "+20 10 7898 3865",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0216": {
+      "name": "Mohamed Kamel",
+      "email": "mohamed.kamel216@example.com",
+      "phone": "+20 12 8517 1954",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0217": {
+      "name": "Youssef Badawi",
+      "email": "youssef.badawi217@example.com",
+      "phone": "+20 10 1626 2547",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0218": {
+      "name": "Nada Metwally",
+      "email": "nada.metwally218@example.com",
+      "phone": "+20 12 7992 3120",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0219": {
+      "name": "Marwa Metwally",
+      "email": "marwa.metwally219@example.com",
+      "phone": "+20 10 3745 8960",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0220": {
+      "name": "Karim Badawi",
+      "email": "karim.badawi220@example.com",
+      "phone": "+20 11 8192 2735",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0221": {
+      "name": "Doaa Hegazy",
+      "email": "doaa.hegazy221@example.com",
+      "phone": "+20 15 7862 2337",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0222": {
+      "name": "Hanan Badawi",
+      "email": "hanan.badawi222@example.com",
+      "phone": "+20 10 0334 3458",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0223": {
+      "name": "Dina Kamel",
+      "email": "dina.kamel223@example.com",
+      "phone": "+20 10 1079 2700",
+      "style": "classic",
+      "sections": [
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0224": {
+      "name": "Rania Badawi",
+      "email": "rania.badawi224@example.com",
+      "phone": "+20 12 5596 2227",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0225": {
+      "name": "Aya Amer",
+      "email": "aya.amer225@example.com",
+      "phone": "+20 15 8550 9069",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0226": {
+      "name": "Aya Badawi",
+      "email": "aya.badawi226@example.com",
+      "phone": "+20 15 9555 9180",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0227": {
+      "name": "Ahmed Abdelaziz",
+      "email": "ahmed.abdelaziz227@example.com",
+      "phone": "+20 10 8524 4888",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0228": {
+      "name": "Omar Mansour",
+      "email": "omar.mansour228@example.com",
+      "phone": "+20 11 5903 4321",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0229": {
+      "name": "Youssef Farouk",
+      "email": "youssef.farouk229@example.com",
+      "phone": "+20 12 8710 8216",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0230": {
+      "name": "Mohamed Nasser",
+      "email": "mohamed.nasser230@example.com",
+      "phone": "+20 11 0002 0578",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0231": {
+      "name": "Mona Ragab",
+      "email": "mona.ragab231@example.com",
+      "phone": "+20 11 9892 1308",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0232": {
+      "name": "Ibrahim Mahmoud",
+      "email": "ibrahim.mahmoud232@example.com",
+      "phone": "+20 10 5723 4238",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0233": {
+      "name": "Khaled Shaker",
+      "email": "khaled.shaker233@example.com",
+      "phone": "+20 11 6337 6997",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0234": {
+      "name": "Amr Shaker",
+      "email": "amr.shaker234@example.com",
+      "phone": "+20 12 7297 8424",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0235": {
+      "name": "Mahmoud Morsi",
+      "email": "mahmoud.morsi235@example.com",
+      "phone": "+20 10 3697 3892",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0236": {
+      "name": "Hassan Fahmy",
+      "email": "hassan.fahmy236@example.com",
+      "phone": "+20 15 3370 0523",
+      "style": "classic",
+      "sections": [
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0237": {
+      "name": "Fatma Radwan",
+      "email": "fatma.radwan237@example.com",
+      "phone": "+20 10 2980 8417",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0238": {
+      "name": "Mahmoud Kamel",
+      "email": "mahmoud.kamel238@example.com",
+      "phone": "+20 11 0366 1633",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0239": {
+      "name": "Karim Soliman",
+      "email": "karim.soliman239@example.com",
+      "phone": "+20 12 7432 9249",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0240": {
+      "name": "Noha Younis",
+      "email": "noha.younis240@example.com",
+      "phone": "+20 15 6883 4340",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0241": {
+      "name": "Tarek Gaber",
+      "email": "tarek.gaber241@example.com",
+      "phone": "+20 10 2177 7377",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0242": {
+      "name": "Heba Fahmy",
+      "email": "heba.fahmy242@example.com",
+      "phone": "+20 11 4534 2785",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0243": {
+      "name": "Ali Younis",
+      "email": "ali.younis243@example.com",
+      "phone": "+20 11 0914 2997",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0244": {
+      "name": "Mariam Morsi",
+      "email": "mariam.morsi244@example.com",
+      "phone": "+20 10 3410 1466",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0245": {
+      "name": "Tarek Abdelaziz",
+      "email": "tarek.abdelaziz245@example.com",
+      "phone": "+20 11 7610 6118",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0246": {
+      "name": "Salma Hassan",
+      "email": "salma.hassan246@example.com",
+      "phone": "+20 15 9124 2120",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0247": {
+      "name": "Noha Mansour",
+      "email": "noha.mansour247@example.com",
+      "phone": "+20 15 5245 6902",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0248": {
+      "name": "Amr Metwally",
+      "email": "amr.metwally248@example.com",
+      "phone": "+20 15 0251 4504",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0249": {
+      "name": "Heba Fathy",
+      "email": "heba.fathy249@example.com",
+      "phone": "+20 11 4454 5884",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0250": {
+      "name": "Marwa Amer",
+      "email": "marwa.amer250@example.com",
+      "phone": "+20 15 0066 0869",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0251": {
+      "name": "Essam Badawi",
+      "email": "essam.badawi251@example.com",
+      "phone": "+20 15 8356 6231",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0252": {
+      "name": "Shaimaa Nasser",
+      "email": "shaimaa.nasser252@example.com",
+      "phone": "+20 15 8334 1042",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0253": {
+      "name": "Hossam Younis",
+      "email": "hossam.younis253@example.com",
+      "phone": "+20 15 8245 2856",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0254": {
+      "name": "Nada Shaker",
+      "email": "nada.shaker254@example.com",
+      "phone": "+20 10 3857 8881",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0255": {
+      "name": "Walid Shaker",
+      "email": "walid.shaker255@example.com",
+      "phone": "+20 12 9854 1279",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0256": {
+      "name": "Rania Morsi",
+      "email": "rania.morsi256@example.com",
+      "phone": "+20 15 4875 2494",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0257": {
+      "name": "Ibrahim Fathy",
+      "email": "ibrahim.fathy257@example.com",
+      "phone": "+20 10 0546 8296",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0258": {
+      "name": "Aya Younis",
+      "email": "aya.younis258@example.com",
+      "phone": "+20 12 1404 5293",
+      "style": "modern",
+      "sections": [
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0259": {
+      "name": "Hanan Amer",
+      "email": "hanan.amer259@example.com",
+      "phone": "+20 10 6942 0683",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0260": {
+      "name": "Karim Metwally",
+      "email": "karim.metwally260@example.com",
+      "phone": "+20 15 3846 4966",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0261": {
+      "name": "Sara Fathy",
+      "email": "sara.fathy261@example.com",
+      "phone": "+20 11 1984 0330",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0262": {
+      "name": "Mostafa Khalil",
+      "email": "mostafa.khalil262@example.com",
+      "phone": "+20 11 7772 3946",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0263": {
+      "name": "Youssef Fathy",
+      "email": "youssef.fathy263@example.com",
+      "phone": "+20 15 7134 3872",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0264": {
+      "name": "Adel Mahmoud",
+      "email": "adel.mahmoud264@example.com",
+      "phone": "+20 12 9953 8969",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0265": {
+      "name": "Yasmin Kamel",
+      "email": "yasmin.kamel265@example.com",
+      "phone": "+20 15 2989 9501",
+      "style": "modern",
+      "sections": [
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0266": {
+      "name": "Heba Metwally",
+      "email": "heba.metwally266@example.com",
+      "phone": "+20 11 1452 5385",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0267": {
+      "name": "Aya Khalil",
+      "email": "aya.khalil267@example.com",
+      "phone": "+20 11 5887 0687",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0268": {
+      "name": "Mahmoud Hegazy",
+      "email": "mahmoud.hegazy268@example.com",
+      "phone": "+20 10 3330 7961",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0269": {
+      "name": "Ibrahim Lotfy",
+      "email": "ibrahim.lotfy269@example.com",
+      "phone": "+20 10 5236 8836",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0270": {
+      "name": "Adel Ragab",
+      "email": "adel.ragab270@example.com",
+      "phone": "+20 15 6683 4123",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0271": {
+      "name": "Tarek Helmy",
+      "email": "tarek.helmy271@example.com",
+      "phone": "+20 12 0403 6238",
+      "style": "classic",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0272": {
+      "name": "Omar Khalil",
+      "email": "omar.khalil272@example.com",
+      "phone": "+20 11 9784 6251",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0273": {
+      "name": "Karim Farouk",
+      "email": "karim.farouk273@example.com",
+      "phone": "+20 15 9587 6924",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0274": {
+      "name": "Adel Fathy",
+      "email": "adel.fathy274@example.com",
+      "phone": "+20 15 2183 7636",
+      "style": "classic",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0275": {
+      "name": "Tarek Hassan",
+      "email": "tarek.hassan275@example.com",
+      "phone": "+20 15 3352 8367",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0276": {
+      "name": "Shaimaa Hegazy",
+      "email": "shaimaa.hegazy276@example.com",
+      "phone": "+20 12 0800 8298",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0277": {
+      "name": "Sherif Shaker",
+      "email": "sherif.shaker277@example.com",
+      "phone": "+20 11 7250 0509",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0278": {
+      "name": "Youssef Kamel",
+      "email": "youssef.kamel278@example.com",
+      "phone": "+20 10 8560 6537",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0279": {
+      "name": "Omar Hegazy",
+      "email": "omar.hegazy279@example.com",
+      "phone": "+20 12 3065 3008",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0280": {
+      "name": "Amira Salem",
+      "email": "amira.salem280@example.com",
+      "phone": "+20 15 7918 8166",
+      "style": "compact",
+      "sections": [
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0281": {
+      "name": "Khaled Ragab",
+      "email": "khaled.ragab281@example.com",
+      "phone": "+20 12 6385 2207",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0282": {
+      "name": "Ibrahim Lotfy",
+      "email": "ibrahim.lotfy282@example.com",
+      "phone": "+20 15 1892 8398",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0283": {
+      "name": "Nada Radwan",
+      "email": "nada.radwan283@example.com",
+      "phone": "+20 10 6317 3761",
+      "style": "modern",
+      "sections": [
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0284": {
+      "name": "Essam Soliman",
+      "email": "essam.soliman284@example.com",
+      "phone": "+20 12 8494 7371",
+      "style": "modern",
+      "sections": [
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0285": {
+      "name": "Adel Saad",
+      "email": "adel.saad285@example.com",
+      "phone": "+20 15 3406 1910",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0286": {
+      "name": "Ahmed Helmy",
+      "email": "ahmed.helmy286@example.com",
+      "phone": "+20 12 9589 4235",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0287": {
+      "name": "Esraa Eid",
+      "email": "esraa.eid287@example.com",
+      "phone": "+20 11 7270 2483",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0288": {
+      "name": "Esraa Zaki",
+      "email": "esraa.zaki288@example.com",
+      "phone": "+20 10 5019 4123",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0289": {
+      "name": "Hanan Hassan",
+      "email": "hanan.hassan289@example.com",
+      "phone": "+20 10 6899 4585",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0290": {
+      "name": "Ayman Radwan",
+      "email": "ayman.radwan290@example.com",
+      "phone": "+20 12 6229 9682",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0291": {
+      "name": "Ayman Radwan",
+      "email": "ayman.radwan291@example.com",
+      "phone": "+20 10 1124 5576",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0292": {
+      "name": "Reem Younis",
+      "email": "reem.younis292@example.com",
+      "phone": "+20 12 8740 7982",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0293": {
+      "name": "Heba Zaki",
+      "email": "heba.zaki293@example.com",
+      "phone": "+20 12 8153 0466",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0294": {
+      "name": "Mahmoud Nasser",
+      "email": "mahmoud.nasser294@example.com",
+      "phone": "+20 12 6163 7070",
+      "style": "modern",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0295": {
+      "name": "Ibrahim Abdelaziz",
+      "email": "ibrahim.abdelaziz295@example.com",
+      "phone": "+20 15 3378 6644",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0296": {
+      "name": "Doaa Mansour",
+      "email": "doaa.mansour296@example.com",
+      "phone": "+20 11 2810 2204",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0297": {
+      "name": "Mahmoud Mansour",
+      "email": "mahmoud.mansour297@example.com",
+      "phone": "+20 10 3968 3578",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0298": {
+      "name": "Fatma Ragab",
+      "email": "fatma.ragab298@example.com",
+      "phone": "+20 11 4846 6804",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    },
+    "cand_0299": {
+      "name": "Sherif Salem",
+      "email": "sherif.salem299@example.com",
+      "phone": "+20 10 1799 0814",
+      "style": "modern",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0300": {
+      "name": "Youssef Hassan",
+      "email": "youssef.hassan300@example.com",
+      "phone": "+20 10 8359 3800",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills"
+      ]
+    },
+    "cand_0301": {
+      "name": "Yasmin Lotfy",
+      "email": "yasmin.lotfy301@example.com",
+      "phone": "+20 15 1513 9137",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0302": {
+      "name": "Amr Fahmy",
+      "email": "amr.fahmy302@example.com",
+      "phone": "+20 10 9367 2225",
+      "style": "classic",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0303": {
+      "name": "Hassan Farouk",
+      "email": "hassan.farouk303@example.com",
+      "phone": "+20 11 9160 5517",
+      "style": "compact",
+      "sections": [
+        "Skills"
+      ]
+    },
+    "cand_0304": {
+      "name": "Doaa Khalil",
+      "email": "doaa.khalil304@example.com",
+      "phone": "+20 11 6136 4839",
+      "style": "classic",
+      "sections": []
+    },
+    "cand_0305": {
+      "name": "Dina Khalil",
+      "email": "dina.khalil305@example.com",
+      "phone": "+20 12 5409 7791",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills",
+        "Awards and training"
+      ]
+    },
+    "cand_0306": {
+      "name": "Mariam Kamel",
+      "email": "mariam.kamel306@example.com",
+      "phone": "+20 12 5512 7998",
+      "style": "compact",
+      "sections": [
+        "Experience",
+        "Projects",
+        "Skills"
+      ]
+    }
+  }
+}

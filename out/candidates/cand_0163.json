@@ -1,0 +1,377 @@
+{
+  "schema_version": "0.2",
+  "candidate_id": "cand_0163",
+  "job_category": "office",
+  "disability": "Total blindness",
+  "skills": [
+    {
+      "name": "listen actively",
+      "level": 2
+    },
+    {
+      "name": "communicate with customers",
+      "level": 2
+    },
+    {
+      "name": "identify customer's needs",
+      "level": 2
+    },
+    {
+      "name": "upsell products",
+      "level": 2
+    },
+    {
+      "name": "measure customer feedback",
+      "level": 3
+    },
+    {
+      "name": "apply conflict management",
+      "level": 2
+    },
+    {
+      "name": "speak different languages",
+      "level": 3
+    },
+    {
+      "name": "perform escalation procedure",
+      "level": 2
+    }
+  ],
+  "cv_text": {
+    "summary": "Reliable Contact Centre Agent bringing 5 years of experience in complaint handling and customer support. Key figures: about 14 complaints resolved per week; 84% customer satisfaction. Core strengths: measure customer feedback and speak different languages.",
+    "experience": "Contact Centre Agent | 3 years\nContact centre, about 340 employees; team of 14\n- Resolved about 14 complaints and difficult situations per week, escalating fewer than 17% to a supervisor\n- Maintained an average customer-satisfaction score of 84% across about 60 surveyed customers per month\n- Served customers in 3 languages, covering about 105 calls and visits per week\nSkills used: measure customer feedback, speak different languages, perform escalation procedure, apply conflict management, identify customer's needs\n\nFront Desk Assistant | 1.5 years\nContact centre, about 60 employees; team of 15\n- Reached 100% of the monthly sales target and raised the average basket value by 6%\n- Answered 40 customer messages per day across phone, email and chat, with an average response time under 11 minutes\nSkills used: listen actively, upsell products\n\nCall Centre Agent | 6 months\nContact centre, about 200 employees; team of 16\n- Handled about 65 customer calls and enquiries per day, resolving 68% at first contact\nSkills used: communicate with customers",
+    "projects": "Frequently-asked-questions guide | 5 months\n- Wrote a guide covering 35 common questions, which reduced average call time by 14%\nSkills used: listen actively, communicate with customers",
+    "awards": "- Received a certificate in customer care after a 50-hour course"
+  },
+  "capabilities": [
+    {
+      "item_code": "OF01",
+      "value": null
+    },
+    {
+      "item_code": "OF02",
+      "value": 7,
+      "unit": "hours",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF03",
+      "value": null
+    },
+    {
+      "item_code": "OF04",
+      "value": 55,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF05",
+      "value": 485,
+      "unit": "m",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF06",
+      "value": null
+    },
+    {
+      "item_code": "OF07",
+      "value": 4,
+      "unit": "/6",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF08",
+      "value": 50,
+      "unit": "steps",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF09",
+      "value": 26,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF10",
+      "value": null
+    },
+    {
+      "item_code": "OF11",
+      "value": 7,
+      "unit": "/12",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF12",
+      "value": 24,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF13",
+      "value": 14,
+      "unit": "/20",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF14",
+      "value": null
+    },
+    {
+      "item_code": "OF15",
+      "value": null
+    },
+    {
+      "item_code": "OF16",
+      "value": null
+    },
+    {
+      "item_code": "OF17",
+      "value": null
+    },
+    {
+      "item_code": "OF18",
+      "value": null
+    },
+    {
+      "item_code": "OF19",
+      "value": null
+    },
+    {
+      "item_code": "OF20",
+      "value": 0,
+      "unit": "/10",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF21",
+      "value": 8,
+      "unit": "seconds",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF22",
+      "value": 4,
+      "unit": "/5",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF23",
+      "value": 13,
+      "unit": "/20",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF24",
+      "value": 16,
+      "unit": "/20",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF25",
+      "value": null
+    },
+    {
+      "item_code": "OF26",
+      "value": null
+    },
+    {
+      "item_code": "OF27",
+      "value": 114,
+      "unit": "minutes",
+      "method": "self_reported"
+    },
+    {
+      "item_code": "OF28",
+      "value": null
+    },
+    {
+      "item_code": "OF29",
+      "value": null
+    },
+    {
+      "item_code": "OF30",
+      "value": null
+    },
+    {
+      "item_code": "OF31",
+      "value": null
+    },
+    {
+      "item_code": "OF32",
+      "value": 3,
+      "unit": "minutes",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF33",
+      "value": 2,
+      "unit": "attempts",
+      "method": "tested"
+    },
+    {
+      "item_code": "OF34",
+      "value": null
+    },
+    {
+      "item_code": "WH_D1_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_3",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D1_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_6",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D2_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D2_5",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D4_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_2",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_3",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_5",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_6",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_7",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_8",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D6_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_4",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D6_5",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D6_6",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_7",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_8",
+      "score": null
+    }
+  ],
+  "input_methods": [
+    "keyboard",
+    "voice"
+  ],
+  "usable_formats": [
+    "audio",
+    "tactile"
+  ],
+  "communication_channels": [
+    "spoken",
+    "written"
+  ],
+  "at_needs": [
+    "screen_reader"
+  ],
+  "preferences": {
+    "remote": false,
+    "location": "Alexandria"
+  }
+}

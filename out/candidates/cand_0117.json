@@ -1,0 +1,334 @@
+{
+  "schema_version": "0.2",
+  "candidate_id": "cand_0117",
+  "job_category": "office",
+  "disability": "Cerebral palsy affecting both legs",
+  "skills": [
+    {
+      "name": "file documents",
+      "level": 2
+    },
+    {
+      "name": "manage digital documents",
+      "level": 2
+    },
+    {
+      "name": "use office systems",
+      "level": 2
+    },
+    {
+      "name": "coordinate events",
+      "level": 2
+    },
+    {
+      "name": "plan schedule",
+      "level": 2
+    },
+    {
+      "name": "draft corporate emails",
+      "level": 2
+    }
+  ],
+  "cv_text": {
+    "summary": "Reliable Administrative Assistant bringing 3 years of experience in office administration and business correspondence. Key figures: 20 spreadsheets and reports maintained; about 45 emails and letters per week. Core strengths: file documents and manage digital documents.",
+    "experience": "Administrative Assistant | 2 years\nPrivate company, about 100 employees; team of 12\n- Maintained 20 spreadsheets and reports, cutting weekly reporting time by 20%\n- Drafted and proofread about 45 emails and letters per week with an error rate below 4%\n- Organised 16 business trips and events per year, all within the approved budget\nSkills used: file documents, use office systems, draft corporate emails, coordinate events\n\nData Entry Clerk | 6 months\nTrading company, about 55 employees; team of 7\n- Scheduled about 30 meetings per week for 3 managers, with fewer than 11% needing rebooking\nSkills used: plan schedule\n\nOffice Assistant | 6 months\nPublic-sector office, about 480 employees; team of 7\n- Digitised and archived 750 paper records, cutting retrieval time by 40%\nSkills used: manage digital documents",
+    "projects": "Annual staff event | 6 months\n- Coordinated an annual event for 80 employees on a budget of EGP 25,000, with 82% positive feedback\nSkills used: coordinate events, plan schedule",
+    "awards": "- Completed a 48-hour training programme in office software\n- Awarded a performance bonus after exceeding monthly targets by 10% for 4 consecutive months"
+  },
+  "capabilities": [
+    {
+      "item_code": "OF01",
+      "value": null
+    },
+    {
+      "item_code": "OF02",
+      "value": null
+    },
+    {
+      "item_code": "OF03",
+      "value": null
+    },
+    {
+      "item_code": "OF04",
+      "value": null
+    },
+    {
+      "item_code": "OF05",
+      "value": null
+    },
+    {
+      "item_code": "OF06",
+      "value": null
+    },
+    {
+      "item_code": "OF07",
+      "value": null
+    },
+    {
+      "item_code": "OF08",
+      "value": null
+    },
+    {
+      "item_code": "OF09",
+      "value": null
+    },
+    {
+      "item_code": "OF10",
+      "value": null
+    },
+    {
+      "item_code": "OF11",
+      "value": null
+    },
+    {
+      "item_code": "OF12",
+      "value": null
+    },
+    {
+      "item_code": "OF13",
+      "value": null
+    },
+    {
+      "item_code": "OF14",
+      "value": null
+    },
+    {
+      "item_code": "OF15",
+      "value": null
+    },
+    {
+      "item_code": "OF16",
+      "value": null
+    },
+    {
+      "item_code": "OF17",
+      "value": null
+    },
+    {
+      "item_code": "OF18",
+      "value": null
+    },
+    {
+      "item_code": "OF19",
+      "value": null
+    },
+    {
+      "item_code": "OF20",
+      "value": null
+    },
+    {
+      "item_code": "OF21",
+      "value": null
+    },
+    {
+      "item_code": "OF22",
+      "value": null
+    },
+    {
+      "item_code": "OF23",
+      "value": null
+    },
+    {
+      "item_code": "OF24",
+      "value": null
+    },
+    {
+      "item_code": "OF25",
+      "value": null
+    },
+    {
+      "item_code": "OF26",
+      "value": null
+    },
+    {
+      "item_code": "OF27",
+      "value": null
+    },
+    {
+      "item_code": "OF28",
+      "value": null
+    },
+    {
+      "item_code": "OF29",
+      "value": null
+    },
+    {
+      "item_code": "OF30",
+      "value": null
+    },
+    {
+      "item_code": "OF31",
+      "value": null
+    },
+    {
+      "item_code": "OF32",
+      "value": null
+    },
+    {
+      "item_code": "OF33",
+      "value": null
+    },
+    {
+      "item_code": "OF34",
+      "value": null
+    },
+    {
+      "item_code": "WH_D1_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_6",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_5",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_2",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D3_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_1",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D4_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D4_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_5",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_6",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_7",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D5_8",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_5",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_6",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_7",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_8",
+      "score": null
+    }
+  ],
+  "input_methods": [
+    "keyboard",
+    "voice"
+  ],
+  "usable_formats": [
+    "visual"
+  ],
+  "communication_channels": [
+    "spoken",
+    "written"
+  ],
+  "at_needs": [
+    "cane"
+  ],
+  "preferences": {
+    "remote": false,
+    "location": "Cairo"
+  }
+}

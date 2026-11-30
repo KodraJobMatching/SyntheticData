@@ -1,0 +1,332 @@
+{
+  "schema_version": "0.2",
+  "candidate_id": "cand_0176",
+  "job_category": "office",
+  "disability": "Tunnel vision",
+  "skills": [
+    {
+      "name": "plan schedule",
+      "level": 2
+    },
+    {
+      "name": "organise business documents",
+      "level": 3
+    },
+    {
+      "name": "company policies",
+      "level": 1
+    },
+    {
+      "name": "use microsoft office",
+      "level": 2
+    },
+    {
+      "name": "fix meetings",
+      "level": 3
+    },
+    {
+      "name": "coordinate events",
+      "level": 3
+    }
+  ],
+  "cv_text": {
+    "summary": "Office Administrator: 5 years of hands-on work in business correspondence and office administration. Track record includes 1,750 paper records digitised; about 26 meetings scheduled per week. Key skills: organise business documents and fix meetings.",
+    "experience": "Office Administrator | 5 years\nPrivate company, about 360 employees; team of 8\n- Digitised and archived 1,750 paper records, cutting retrieval time by 45%\n- Scheduled about 26 meetings per week for 4 managers, with fewer than 13% needing rebooking\nSkills used: coordinate events, organise business documents, fix meetings, plan schedule, use microsoft office, company policies",
+    "projects": "Annual staff event | 5 months\n- Coordinated an annual event for 150 employees on a budget of EGP 45,000, with 90% positive feedback\nSkills used: fix meetings, coordinate events, plan schedule",
+    "awards": null
+  },
+  "capabilities": [
+    {
+      "item_code": "OF01",
+      "value": null
+    },
+    {
+      "item_code": "OF02",
+      "value": null
+    },
+    {
+      "item_code": "OF03",
+      "value": null
+    },
+    {
+      "item_code": "OF04",
+      "value": null
+    },
+    {
+      "item_code": "OF05",
+      "value": null
+    },
+    {
+      "item_code": "OF06",
+      "value": null
+    },
+    {
+      "item_code": "OF07",
+      "value": null
+    },
+    {
+      "item_code": "OF08",
+      "value": null
+    },
+    {
+      "item_code": "OF09",
+      "value": null
+    },
+    {
+      "item_code": "OF10",
+      "value": null
+    },
+    {
+      "item_code": "OF11",
+      "value": null
+    },
+    {
+      "item_code": "OF12",
+      "value": null
+    },
+    {
+      "item_code": "OF13",
+      "value": null
+    },
+    {
+      "item_code": "OF14",
+      "value": null
+    },
+    {
+      "item_code": "OF15",
+      "value": null
+    },
+    {
+      "item_code": "OF16",
+      "value": null
+    },
+    {
+      "item_code": "OF17",
+      "value": null
+    },
+    {
+      "item_code": "OF18",
+      "value": null
+    },
+    {
+      "item_code": "OF19",
+      "value": null
+    },
+    {
+      "item_code": "OF20",
+      "value": null
+    },
+    {
+      "item_code": "OF21",
+      "value": null
+    },
+    {
+      "item_code": "OF22",
+      "value": null
+    },
+    {
+      "item_code": "OF23",
+      "value": null
+    },
+    {
+      "item_code": "OF24",
+      "value": null
+    },
+    {
+      "item_code": "OF25",
+      "value": null
+    },
+    {
+      "item_code": "OF26",
+      "value": null
+    },
+    {
+      "item_code": "OF27",
+      "value": null
+    },
+    {
+      "item_code": "OF28",
+      "value": null
+    },
+    {
+      "item_code": "OF29",
+      "value": null
+    },
+    {
+      "item_code": "OF30",
+      "value": null
+    },
+    {
+      "item_code": "OF31",
+      "value": null
+    },
+    {
+      "item_code": "OF32",
+      "value": null
+    },
+    {
+      "item_code": "OF33",
+      "value": null
+    },
+    {
+      "item_code": "OF34",
+      "value": null
+    },
+    {
+      "item_code": "WH_D1_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_5",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_6",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D2_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_4",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D2_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D3_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D3_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D3_3",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D3_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_1",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D4_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D4_3",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D4_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_1",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_3",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_5",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D5_6",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D5_7",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_8",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_1",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_3",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_6",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_7",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_8",
+      "score": 4
+    }
+  ],
+  "input_methods": [
+    "keyboard",
+    "voice"
+  ],
+  "usable_formats": [
+    "audio"
+  ],
+  "communication_channels": [
+    "spoken",
+    "written"
+  ],
+  "at_needs": [],
+  "preferences": {
+    "remote": false,
+    "location": "Cairo"
+  }
+}

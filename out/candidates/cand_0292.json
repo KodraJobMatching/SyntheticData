@@ -1,0 +1,341 @@
+{
+  "schema_version": "0.2",
+  "candidate_id": "cand_0292",
+  "job_category": "office",
+  "disability": "Paralysis of one side of the body",
+  "skills": [
+    {
+      "name": "upsell products",
+      "level": 3
+    },
+    {
+      "name": "speak different languages",
+      "level": 4
+    },
+    {
+      "name": "customer service",
+      "level": 4
+    },
+    {
+      "name": "listen actively",
+      "level": 3
+    },
+    {
+      "name": "perform escalation procedure",
+      "level": 2
+    },
+    {
+      "name": "identify customer's needs",
+      "level": 4
+    },
+    {
+      "name": "communicate with customers",
+      "level": 3
+    },
+    {
+      "name": "usse customer relationship management software",
+      "level": 3
+    }
+  ],
+  "cv_text": {
+    "summary": "Senior Contact Centre Agent: 8 years of hands-on work in complaint handling and refund handling. Track record includes 92% customer satisfaction; customers served in 4 languages. Key skills: speak different languages and customer service.",
+    "experience": "Senior Contact Centre Agent | 5.5 years\nOnline retailer, about 210 employees; team of 21\n- Maintained an average customer-satisfaction score of 92% across about 130 surveyed customers per month\n- Served customers in 4 languages, covering about 90 calls and visits per week\n- Logged 130 customer cases per week in the CRM system, with 90% of records complete and correct\nSkills used: speak different languages, identify customer's needs, customer service, usse customer relationship management software, communicate with customers\n\nFront Desk Assistant | 2.5 years\nTelecom company, about 350 employees; team of 20\n- Resolved about 17 complaints and difficult situations per week, escalating fewer than 18% to a supervisor\n- Answered 60 customer messages per day across phone, email and chat, with an average response time under 8 minutes\n- Reached 105% of the monthly sales target and raised the average basket value by 9%\nSkills used: listen actively, upsell products, perform escalation procedure",
+    "projects": null,
+    "awards": "- Rated 90% positive in an annual customer and colleague feedback review\n- Completed a 56-hour training programme in conflict management"
+  },
+  "capabilities": [
+    {
+      "item_code": "OF01",
+      "value": null
+    },
+    {
+      "item_code": "OF02",
+      "value": null
+    },
+    {
+      "item_code": "OF03",
+      "value": null
+    },
+    {
+      "item_code": "OF04",
+      "value": null
+    },
+    {
+      "item_code": "OF05",
+      "value": null
+    },
+    {
+      "item_code": "OF06",
+      "value": null
+    },
+    {
+      "item_code": "OF07",
+      "value": null
+    },
+    {
+      "item_code": "OF08",
+      "value": null
+    },
+    {
+      "item_code": "OF09",
+      "value": null
+    },
+    {
+      "item_code": "OF10",
+      "value": null
+    },
+    {
+      "item_code": "OF11",
+      "value": null
+    },
+    {
+      "item_code": "OF12",
+      "value": null
+    },
+    {
+      "item_code": "OF13",
+      "value": null
+    },
+    {
+      "item_code": "OF14",
+      "value": null
+    },
+    {
+      "item_code": "OF15",
+      "value": null
+    },
+    {
+      "item_code": "OF16",
+      "value": null
+    },
+    {
+      "item_code": "OF17",
+      "value": null
+    },
+    {
+      "item_code": "OF18",
+      "value": null
+    },
+    {
+      "item_code": "OF19",
+      "value": null
+    },
+    {
+      "item_code": "OF20",
+      "value": null
+    },
+    {
+      "item_code": "OF21",
+      "value": null
+    },
+    {
+      "item_code": "OF22",
+      "value": null
+    },
+    {
+      "item_code": "OF23",
+      "value": null
+    },
+    {
+      "item_code": "OF24",
+      "value": null
+    },
+    {
+      "item_code": "OF25",
+      "value": null
+    },
+    {
+      "item_code": "OF26",
+      "value": null
+    },
+    {
+      "item_code": "OF27",
+      "value": null
+    },
+    {
+      "item_code": "OF28",
+      "value": null
+    },
+    {
+      "item_code": "OF29",
+      "value": null
+    },
+    {
+      "item_code": "OF30",
+      "value": null
+    },
+    {
+      "item_code": "OF31",
+      "value": null
+    },
+    {
+      "item_code": "OF32",
+      "value": null
+    },
+    {
+      "item_code": "OF33",
+      "value": null
+    },
+    {
+      "item_code": "OF34",
+      "value": null
+    },
+    {
+      "item_code": "WH_D1_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_2",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D1_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D1_4",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D1_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_6",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D2_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_2",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D2_3",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D2_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D2_5",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D3_1",
+      "score": 2
+    },
+    {
+      "item_code": "WH_D3_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_3",
+      "score": 2
+    },
+    {
+      "item_code": "WH_D3_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D4_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D4_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_5",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_6",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D5_7",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_8",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_1",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_2",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_3",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_4",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_5",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_6",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_7",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_8",
+      "score": null
+    }
+  ],
+  "input_methods": [
+    "keyboard",
+    "pointer",
+    "touch"
+  ],
+  "usable_formats": [
+    "visual"
+  ],
+  "communication_channels": [
+    "spoken",
+    "written"
+  ],
+  "at_needs": [],
+  "preferences": {
+    "remote": true,
+    "location": "Kafr El-Sheikh"
+  }
+}

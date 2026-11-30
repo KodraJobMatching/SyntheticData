@@ -1,0 +1,293 @@
+{
+  "schema_version": "0.2",
+  "candidate_id": "cand_0102",
+  "job_category": "mobility",
+  "disability": "Glaucoma",
+  "skills": [
+    {
+      "name": "wear appropriate protective gear",
+      "level": 1
+    },
+    {
+      "name": "types of metal",
+      "level": 2
+    },
+    {
+      "name": "perform welding inspection",
+      "level": 1
+    },
+    {
+      "name": "apply arc welding techniques",
+      "level": 1
+    },
+    {
+      "name": "operate oxy-fuel cutting torch",
+      "level": 1
+    },
+    {
+      "name": "handle gas cylinders",
+      "level": 1
+    }
+  ],
+  "cv_text": {
+    "summary": "Reliable Junior Metal Welder bringing 1 year of experience in metal fabrication and gas welding. Key figures: 4 safety checks per month; materials selected for 21 jobs per month. Core strengths: types of metal and wear appropriate protective gear.",
+    "experience": "Junior Metal Welder | 1 year\nFabrication company, about 200 employees; team of 4\n- Completed 4 safety checks on equipment and gas supplies per month, with no recorded incidents\n- Selected filler metals and materials for 21 different jobs per month, cutting material waste by 7%\nSkills used: types of metal, apply arc welding techniques, handle gas cylinders, perform welding inspection, wear appropriate protective gear, operate oxy-fuel cutting torch",
+    "projects": "Steel frame fabrication | 3 months\n- Fabricated 30 steel frames, with 86% passing inspection at first review\nSkills used: apply arc welding techniques\n\nRework reduction | 2 months\n- Introduced a pre-weld check that cut rework on 100 components by 20%\nSkills used: types of metal, perform welding inspection",
+    "awards": "- Completed a 40-hour training programme in quality inspection"
+  },
+  "capabilities": [
+    {
+      "item_code": "PC01",
+      "value": null
+    },
+    {
+      "item_code": "PC02",
+      "value": null
+    },
+    {
+      "item_code": "PC03",
+      "value": null
+    },
+    {
+      "item_code": "PC04",
+      "value": null
+    },
+    {
+      "item_code": "PC05",
+      "value": null
+    },
+    {
+      "item_code": "PC06",
+      "value": null
+    },
+    {
+      "item_code": "PC07",
+      "value": null
+    },
+    {
+      "item_code": "PC08",
+      "value": null
+    },
+    {
+      "item_code": "PC09",
+      "value": null
+    },
+    {
+      "item_code": "PC10",
+      "value": null
+    },
+    {
+      "item_code": "PC11",
+      "value": null
+    },
+    {
+      "item_code": "PC12",
+      "value": null
+    },
+    {
+      "item_code": "PC13",
+      "value": null
+    },
+    {
+      "item_code": "PC14",
+      "value": null
+    },
+    {
+      "item_code": "PC15",
+      "value": null
+    },
+    {
+      "item_code": "PC16",
+      "value": null
+    },
+    {
+      "item_code": "PC17",
+      "value": null
+    },
+    {
+      "item_code": "PC18",
+      "value": null
+    },
+    {
+      "item_code": "PC19",
+      "value": null
+    },
+    {
+      "item_code": "PC20",
+      "value": null
+    },
+    {
+      "item_code": "PC21",
+      "value": null
+    },
+    {
+      "item_code": "PC22",
+      "value": null
+    },
+    {
+      "item_code": "PC23",
+      "value": null
+    },
+    {
+      "item_code": "PC24",
+      "value": null
+    },
+    {
+      "item_code": "WH_D1_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_3",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D1_4",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D1_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D1_6",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D2_1",
+      "score": 5
+    },
+    {
+      "item_code": "WH_D2_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D2_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D2_4",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D2_5",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D3_1",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D3_4",
+      "score": null
+    },
+    {
+      "item_code": "WH_D4_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_3",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D4_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_1",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D5_2",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D5_3",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_4",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D5_5",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_6",
+      "score": null
+    },
+    {
+      "item_code": "WH_D5_7",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D5_8",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_1",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_2",
+      "score": null
+    },
+    {
+      "item_code": "WH_D6_3",
+      "score": 3
+    },
+    {
+      "item_code": "WH_D6_4",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_5",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_6",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_7",
+      "score": 4
+    },
+    {
+      "item_code": "WH_D6_8",
+      "score": 4
+    }
+  ],
+  "input_methods": [
+    "keyboard",
+    "voice"
+  ],
+  "usable_formats": [
+    "visual",
+    "audio"
+  ],
+  "communication_channels": [
+    "spoken",
+    "written"
+  ],
+  "at_needs": [],
+  "preferences": {
+    "remote": false,
+    "location": "Cairo"
+  }
+}

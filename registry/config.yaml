@@ -75,6 +75,57 @@ incomplete_job_share: 0.12
 skills_per_job: {essential: [3, 5], preferred: [1, 3]}
 
 
+# ---------------------------------------------------------------------------
+# CV text (generator/cv_content.py, content in registry/cv_templates.yaml)
+# ---------------------------------------------------------------------------
+# rich   = summary, one to three quantified roles, projects, awards.
+# legacy = the original three-sentence CV (the committed Final Data was made this way).
+#          Keep it to reproduce that dataset exactly; its few settings sit under `legacy:` below.
+cv_generation:
+  mode: rich
+
+  # Which sections a CV gets. Each is an independent chance per candidate.
+  summary_probability: 0.90          # needs an experience section, because it quotes its numbers
+  experience_probability: 0.85
+  projects_probability: 0.55
+  awards_probability: 0.35
+  sparse_probability: 0.12           # sparse CV: one role, 1-2 bullets, no organisation line, no summary/projects/awards
+  no_text_probability: 0.04          # CV with nothing written at all
+
+  # Experience. Total years come from the same value that sets the skill levels, so they agree.
+  entry_level_months: 6              # a candidate with 0 years shows this many months (as "Trainee ...")
+  min_years_for_extra_role: 2        # below this there is only one role
+  extra_roles_weights: {0: 0.35, 1: 0.45, 2: 0.20}   # earlier roles in addition to the main one
+  main_role_share: [0.50, 0.80]      # share of total time spent in the most recent role
+  main_role_skill_share: 0.60        # share of skills (highest levels first) shown in the most recent role
+  role_unit_months: 6                # role lengths are multiples of this
+  bullets_per_role: [2, 4]
+  sparse_bullets: [1, 2]
+  seniority_prefix: [[0, "Trainee"], [1, "Junior"], [2, ""], [8, "Senior"]]   # [from this many years, prefix]
+
+  projects_count_weights: {1: 0.70, 2: 0.30}
+  project_months: [2, 10]
+  awards_count_weights: {1: 0.60, 2: 0.40}
+
+  # Quantification: where a number lands inside its range [low, high] (see cv_templates.yaml),
+  # by the level of the skill behind it. Level 1 -> bottom of the range, level 5 -> top.
+  # For "lower is better" figures (error rates, waiting times) it is mirrored.
+  level_position:
+    1: [0.00, 0.25]
+    2: [0.15, 0.45]
+    3: [0.35, 0.65]
+    4: [0.55, 0.85]
+    5: [0.75, 1.00]
+
+  # Only read when mode is legacy.
+  legacy:
+    experience_probability: 0.85
+    projects_probability: 0.45
+    awards_probability: 0.20
+    sparse_probability: 0.12
+    no_text_probability: 0.04
+
+
 # A threshold is needed where the job side and the candidate side are different kinds of answer. 
 # The job says something like “route is not step-free” (yes/no), and the candidate’s data is a number like “can climb 2 flights”. 
 # Someone has to decide how many flights counts as “can manage stairs”. 

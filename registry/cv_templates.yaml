@@ -1,0 +1,937 @@
+# Content for the quantified CVs written by generator/cv_content.py.
+# Switch between this and the old 3-sentence CV with  cv_generation.mode  in config.yaml.
+#
+# HOW A NUMBER IS PRODUCED
+#   Every {placeholder} in a text has an entry under `params`:
+#       range: [low, high]   the smallest and largest value that makes sense
+#       round: step          values are rounded to a multiple of this (default 1)
+#       better: high | low   high (default): a better skill level gives a larger number
+#                            low: a better skill level gives a smaller number
+#                            (error rates, waiting times, minutes to find a file)
+#   The skill LEVEL (1-5) of the skill behind the bullet decides where in the range the number
+#   lands, using cv_generation.level_position in config.yaml. So a level 1 file-clerk handles about
+#   50 documents a week and a level 5 file-clerk about 350. Same seed = same numbers.
+#
+# TWO SPECIAL PLACEHOLDERS (no params needed)
+#   {skill}  the canonical skill name  (fallback bullets only)
+#   {topic}  a training topic from the occupation's `training` list (awards only)
+#
+# RULES THE LOADER ENFORCES (it stops with a clear message if one is broken)
+#   * every {placeholder} has a params entry, and every params entry is used
+#   * no physical-capacity claims (kg, lifting, carrying, standing ...) and no
+#     disability words. CV text must never contradict or leak the capability data.
+#
+# `skills` lists use the canonical skill names from job_templates.yaml.
+# A bullet may carry `only: [...]` to restrict it to some of its family's skills.
+# A skill that no family covers gets a bullet from `fallback`.
+
+
+families:
+
+  documents:
+    skills: [file documents, organise business documents, manage digital documents,
+             digitise documents, manage digital archives, documentation types]
+    bullets:
+      - text: "Filed, indexed and retrieved about {n} documents per week, keeping average retrieval time under {m} minutes"
+        short: "about {n} documents filed per week"
+        params:
+          n: {range: [40, 400], round: 10}
+          m: {range: [2, 10], better: low}
+      - text: "Digitised and archived {n} paper records, cutting retrieval time by {p}%"
+        short: "{n} paper records digitised"
+        params:
+          n: {range: [200, 3000], round: 50}
+          p: {range: [20, 70], round: 5}
+
+  correspondence:
+    skills: [draft corporate emails, prepare correspondence for customers, apply grammar and spelling rules,
+             use word processing software, use different communication channels]
+    bullets:
+      - text: "Drafted and proofread about {n} emails and letters per week with an error rate below {p}%"
+        short: "about {n} emails and letters per week"
+        params:
+          n: {range: [15, 150], round: 5}
+          p: {range: [1, 6], better: low}
+      - text: "Prepared {n} customer letters and notices per month, each sent within {m} working days of the request"
+        short: "{n} customer letters per month"
+        params:
+          n: {range: [20, 200], round: 10}
+          m: {range: [1, 5], better: low}
+
+  scheduling:
+    skills: [plan schedule, fix meetings]
+    bullets:
+      - text: "Scheduled about {n} meetings per week for {m} managers, with fewer than {p}% needing rebooking"
+        short: "about {n} meetings scheduled per week"
+        params:
+          n: {range: [8, 60], round: 2}
+          m: {range: [2, 8]}
+          p: {range: [2, 15], better: low}
+
+  events_travel:
+    skills: [organise travel arrangements for staff, coordinate events]
+    bullets:
+      - text: "Organised {n} business trips and events per year, all within the approved budget"
+        short: "{n} trips and events organised per year"
+        params:
+          n: {range: [4, 40], round: 2}
+      - text: "Coordinated {n} internal events per year for up to {m} attendees"
+        short: "{n} internal events per year"
+        params:
+          n: {range: [2, 14]}
+          m: {range: [20, 200], round: 10}
+
+  mail_packages:
+    skills: [handle mail, handle delivered packages]
+    bullets:
+      - text: "Sorted and distributed about {n} items of incoming and outgoing mail per day"
+        short: "about {n} mail items per day"
+        params:
+          n: {range: [20, 200], round: 10}
+      - text: "Logged and routed {n} deliveries per week, with {p}% reaching the right person on the first attempt"
+        short: "{n} deliveries routed per week"
+        params:
+          n: {range: [15, 150], round: 5}
+          p: {range: [90, 99]}
+
+  office_software:
+    skills: [use microsoft office, use spreadsheets software, use office systems,
+             perform office routine activities, prepare presentation material]
+    bullets:
+      - text: "Maintained {n} spreadsheets and reports, cutting weekly reporting time by {p}%"
+        short: "{n} spreadsheets and reports maintained"
+        params:
+          n: {range: [5, 60], round: 5}
+          p: {range: [10, 40], round: 5}
+      - text: "Prepared {n} presentations and reports per month for management"
+        short: "{n} reports and presentations per month"
+        params:
+          n: {range: [2, 20]}
+
+  supplies:
+    skills: [maintain inventory of office supplies, order supplies]
+    bullets:
+      - text: "Tracked about {n} supply items and kept stock-outs below {p}% of the time"
+        short: "about {n} supply items tracked"
+        params:
+          n: {range: [50, 400], round: 10}
+          p: {range: [1, 8], better: low}
+
+  cash_payments:
+    skills: [operate cash register, process payments, count money, handle petty cash,
+             handle payments in dentistry, issue sales invoices, monitor check-out point, apply numeracy skills]
+    bullets:
+      - text: "Processed about {n} transactions per shift with {p}% cash-drawer accuracy"
+        short: "about {n} transactions per shift"
+        only: [operate cash register, process payments, monitor check-out point, apply numeracy skills, handle payments in dentistry]
+        params:
+          n: {range: [40, 300], round: 10}
+          p: {range: [95, 99]}
+      - text: "Reconciled daily takings of up to EGP {n} with a variance under {m}%"
+        short: "daily takings of up to EGP {n} reconciled"
+        only: [count money, handle petty cash, issue sales invoices, operate cash register, process payments]
+        params:
+          n: {range: [2000, 60000], round: 1000}
+          m: {range: [1, 4], better: low}
+
+  loyalty:
+    skills: [process loyalty schemes]
+    bullets:
+      - text: "Enrolled about {n} customers per month in the loyalty scheme"
+        short: "about {n} loyalty sign-ups per month"
+        params:
+          n: {range: [20, 300], round: 10}
+
+  orders_refunds:
+    skills: [process refunds, process customer orders, process booking]
+    bullets:
+      - text: "Processed about {n} orders, bookings and refunds per day, with {p}% completed correctly the first time"
+        short: "about {n} orders and bookings per day"
+        params:
+          n: {range: [15, 120], round: 5}
+          p: {range: [90, 99]}
+      - text: "Handled {n} refund and exchange requests per week, each resolved within {m} working days"
+        short: "{n} refund requests per week"
+        params:
+          n: {range: [10, 90], round: 5}
+          m: {range: [1, 5], better: low}
+
+  phone_contact:
+    skills: [communicate by telephone, communicate with customers, provide information, listen actively,
+             disseminate messages to people, use e-services, screen clients]
+    bullets:
+      - text: "Handled about {n} customer calls and enquiries per day, resolving {p}% at first contact"
+        short: "about {n} calls per day"
+        params:
+          n: {range: [20, 120], round: 5}
+          p: {range: [60, 92], round: 2}
+      - text: "Answered {n} customer messages per day across phone, email and chat, with an average response time under {m} minutes"
+        short: "{n} customer messages per day"
+        params:
+          n: {range: [15, 100], round: 5}
+          m: {range: [2, 15], better: low}
+
+  front_desk:
+    skills: [greet guests, maintain reception area, register visitors, administer appointments]
+    bullets:
+      - text: "Greeted and registered about {n} visitors per day"
+        short: "about {n} visitors per day"
+        only: [greet guests, maintain reception area, register visitors]
+        params:
+          n: {range: [15, 150], round: 5}
+      - text: "Booked and confirmed {n} appointments per week, reducing no-shows to {p}%"
+        short: "{n} appointments booked per week"
+        only: [administer appointments, register visitors]
+        params:
+          n: {range: [20, 200], round: 5}
+          p: {range: [3, 15], better: low}
+
+  records:
+    skills: [maintain logbooks, keep records of customer interaction, keep records for dental prostheses,
+             record healthcare users' billing information, company policies]
+    bullets:
+      - text: "Maintained about {n} log and customer records per week, with {p}% accuracy in internal audits"
+        short: "about {n} records maintained per week"
+        only: [maintain logbooks, keep records of customer interaction, keep records for dental prostheses, record healthcare users' billing information]
+        params:
+          n: {range: [30, 300], round: 10}
+          p: {range: [92, 99]}
+      - text: "Applied company policies and procedures in about {n} routine cases per week, with {p}% compliance in audits"
+        short: "about {n} policy cases per week"
+        only: [company policies]
+        params:
+          n: {range: [20, 200], round: 10}
+          p: {range: [90, 99]}
+
+  complaints:
+    skills: [handle customer complaints, apply conflict management, perform escalation procedure, deal with patients' anxiety]
+    bullets:
+      - text: "Resolved about {n} complaints and difficult situations per week, escalating fewer than {p}% to a supervisor"
+        short: "about {n} complaints resolved per week"
+        params:
+          n: {range: [3, 40]}
+          p: {range: [5, 25], better: low}
+
+  satisfaction:
+    skills: [guarantee customer satisfaction, identify customer's needs, ensure client orientation,
+             customer service, measure customer feedback]
+    bullets:
+      - text: "Maintained an average customer-satisfaction score of {p}% across about {n} surveyed customers per month"
+        short: "{p}% customer satisfaction"
+        params:
+          p: {range: [80, 98]}
+          n: {range: [20, 200], round: 10}
+
+  crm_knowledge:
+    skills: [use customer relationship management software, knowledge base]
+    bullets:
+      - text: "Logged {n} customer cases per week in the CRM system, with {p}% of records complete and correct"
+        short: "{n} CRM cases per week"
+        only: [use customer relationship management software]
+        params:
+          n: {range: [30, 250], round: 10}
+          p: {range: [85, 99]}
+      - text: "Wrote and updated {n} knowledge-base articles per quarter, used by a team of {m} agents"
+        short: "{n} knowledge-base articles per quarter"
+        only: [knowledge base]
+        params:
+          n: {range: [4, 40], round: 2}
+          m: {range: [5, 40], round: 5}
+
+  languages:
+    skills: [speak different languages]
+    bullets:
+      - text: "Served customers in {n} languages, covering about {m} calls and visits per week"
+        short: "customers served in {n} languages"
+        params:
+          n: {range: [2, 4]}
+          m: {range: [20, 150], round: 5}
+
+  selling:
+    skills: [carry out active selling, upsell products, demonstrate products' features,
+             provide customer guidance on product selection, product comprehension]
+    bullets:
+      - text: "Reached {p}% of the monthly sales target and raised the average basket value by {m}%"
+        short: "{p}% of the monthly sales target"
+        only: [carry out active selling, upsell products]
+        params:
+          p: {range: [85, 125], round: 5}
+          m: {range: [3, 18]}
+      - text: "Advised about {n} customers per day on product choice, demonstrating features across {m} product lines"
+        short: "about {n} customers advised per day"
+        only: [demonstrate products' features, provide customer guidance on product selection, product comprehension]
+        params:
+          n: {range: [15, 80], round: 5}
+          m: {range: [10, 80], round: 5}
+
+  retail_stock:
+    skills: [stock shelves, monitor stock level]
+    bullets:
+      - text: "Monitored about {n} product lines and kept out-of-stock items below {p}%"
+        short: "about {n} product lines monitored"
+        params:
+          n: {range: [100, 1500], round: 50}
+          p: {range: [1, 8], better: low}
+
+  retail_floor:
+    skills: [organise product display, put up price tags, maintain store cleanliness, maintain check-out area cleanliness,
+             package purchases in bags, carry out specialised packing for customers, perform multiple tasks at the same time]
+    bullets:
+      - text: "Refreshed {n} displays and price tags per week to match promotions and new stock"
+        short: "{n} displays updated per week"
+        only: [organise product display, put up price tags]
+        params:
+          n: {range: [10, 120], round: 5}
+      - text: "Bagged and packed purchases for about {n} customers per hour at peak times, with waiting time under {m} minutes"
+        short: "about {n} customers per hour at peak times"
+        only: [package purchases in bags, carry out specialised packing for customers, perform multiple tasks at the same time,
+               maintain store cleanliness, maintain check-out area cleanliness]
+        params:
+          n: {range: [8, 40], round: 2}
+          m: {range: [2, 10], better: low}
+
+  loss_prevention:
+    skills: [prevent shoplifting, manage theft prevention]
+    bullets:
+      - text: "Helped keep stock losses below {p}% across about {n} transactions per day"
+        short: "stock losses kept below {p}%"
+        params:
+          p: {range: [1, 5], better: low}
+          n: {range: [100, 600], round: 50}
+
+  data_entry:
+    skills: [process data, maintain data entry requirements, manage data, use databases, database, query languages,
+             perform data cleansing, normalise data, implement data quality processes,
+             optical character recognition software, apply information security policies]
+    bullets:
+      - text: "Entered about {n} records per day at {p}% accuracy"
+        short: "about {n} records entered per day"
+        only: [process data, maintain data entry requirements, manage data]
+        params:
+          n: {range: [150, 1200], round: 50}
+          p: {range: [95, 99]}
+      - text: "Maintained a database of {n} records and validated entries against source documents, with fewer than {m} errors per 1,000 entries"
+        short: "a database of {n} records maintained"
+        only: [use databases, database, manage data]
+        params:
+          n: {range: [2000, 50000], round: 500}
+          m: {range: [1, 10], better: low}
+      - text: "Cleaned and standardised {n} records, removing duplicates and errors in {p}% of them"
+        short: "{n} records cleaned"
+        only: [perform data cleansing, normalise data, implement data quality processes]
+        params:
+          n: {range: [500, 20000], round: 500}
+          p: {range: [3, 20]}
+      - text: "Scanned and digitised {n} pages per week using OCR software, with {p}% text accuracy after review"
+        short: "{n} pages digitised per week"
+        only: [optical character recognition software]
+        params:
+          n: {range: [100, 1500], round: 50}
+          p: {range: [90, 99]}
+      - text: "Wrote and ran {n} database queries per week to produce reports for the team"
+        short: "{n} queries run per week"
+        only: [query languages, database, use databases]
+        params:
+          n: {range: [5, 60], round: 5}
+      - text: "Handled {n} confidential records per week under information-security procedures, with zero data incidents"
+        short: "{n} confidential records handled per week"
+        only: [apply information security policies]
+        params:
+          n: {range: [50, 800], round: 50}
+
+  tax:
+    skills: [prepare tax returns forms, calculate tax, tax legislation]
+    bullets:
+      - text: "Prepared {n} tax returns per season, with {p}% accepted without amendment"
+        short: "{n} tax returns per season"
+        params:
+          n: {range: [20, 250], round: 10}
+          p: {range: [90, 99]}
+
+  statements:
+    skills: [perform balance sheet operations, prepare financial statements, interpret financial statements]
+    bullets:
+      - text: "Prepared monthly balance sheets and financial statements for {n} entities, closing the books within {m} working days"
+        short: "monthly statements for {n} entities"
+        params:
+          n: {range: [1, 12]}
+          m: {range: [3, 12], better: low}
+
+  ledgers:
+    skills: [check accounting records, identify accounting errors, bookkeeping regulations]
+    bullets:
+      - text: "Reviewed about {n} ledger entries per week and corrected errors, bringing the discrepancy rate under {p}%"
+        short: "about {n} ledger entries reviewed per week"
+        params:
+          n: {range: [100, 1500], round: 50}
+          p: {range: [1, 5], better: low}
+
+  client_accounts:
+    skills: [manage accounts]
+    bullets:
+      - text: "Managed {n} client accounts and reconciled each one monthly"
+        short: "{n} client accounts managed"
+        params:
+          n: {range: [5, 80], round: 5}
+
+  budgets:
+    skills: [manage budgets, financial forecasting, perform cost accounting activities, advise on financial matters]
+    bullets:
+      - text: "Managed budgets totalling EGP {n} million and kept spending within {p}% of plan"
+        short: "budgets of EGP {n} million managed"
+        params:
+          n: {range: [1, 50]}
+          p: {range: [2, 10], better: low}
+
+  payroll:
+    skills: [manage payroll reports]
+    bullets:
+      - text: "Processed payroll for {n} employees each month with {p}% accuracy"
+        short: "payroll for {n} employees"
+        params:
+          n: {range: [20, 400], round: 10}
+          p: {range: [97, 99]}
+
+  audit:
+    skills: [liaise with auditors]
+    bullets:
+      - text: "Supported {n} audits per year and closed {p}% of audit queries by the agreed deadline"
+        short: "{n} audits supported per year"
+        params:
+          n: {range: [1, 6]}
+          p: {range: [80, 98], round: 2}
+
+  welding:
+    skills: [operate welding equipment, apply arc welding techniques, perform metal active gas welding,
+             perform tungsten inert gas welding, perform metal inert gas welding, join metals,
+             apply soldering techniques, welding techniques]
+    bullets:
+      - text: "Completed about {n} welded joints per week, with {p}% passing first-time inspection"
+        short: "about {n} welded joints per week"
+        params:
+          n: {range: [20, 150], round: 5}
+          p: {range: [85, 99]}
+
+  welding_inspection:
+    skills: [spot metal imperfections, perform welding inspection]
+    bullets:
+      - text: "Inspected {n} welded components per week and reduced rework to {p}%"
+        short: "{n} components inspected per week"
+        params:
+          n: {range: [20, 200], round: 10}
+          p: {range: [2, 12], better: low}
+
+  welding_materials:
+    skills: [select filler metal, types of metal]
+    bullets:
+      - text: "Selected filler metals and materials for {n} different jobs per month, cutting material waste by {p}%"
+        short: "materials selected for {n} jobs per month"
+        params:
+          n: {range: [5, 40]}
+          p: {range: [3, 20]}
+
+  welding_drawings:
+    skills: [interpret 2D plans, read standard blueprints]
+    bullets:
+      - text: "Worked from {n} technical drawings per month and produced parts within a {m} mm tolerance"
+        short: "{n} technical drawings per month"
+        params:
+          n: {range: [4, 40]}
+          m: {range: [1, 5], better: low}
+
+  welding_safety:
+    skills: [wear appropriate protective gear, handle gas cylinders]
+    bullets:
+      - text: "Completed {n} safety checks on equipment and gas supplies per month, with no recorded incidents"
+        short: "{n} safety checks per month"
+        params:
+          n: {range: [4, 40], round: 2}
+
+  cutting:
+    skills: [operate oxy-fuel cutting torch, operate plasma cutting torch]
+    bullets:
+      - text: "Cut and prepared about {n} metal parts per week to specification"
+        short: "about {n} metal parts cut per week"
+        params:
+          n: {range: [20, 200], round: 10}
+
+  artwork:
+    skills: [create original paintings, create artwork, paint decorative designs, paint sets, decorate furniture,
+             decorate textile articles, paint surfaces, use painting techniques]
+    bullets:
+      - text: "Completed about {n} commissioned artworks and decorative projects per year, delivered on time in {p}% of cases"
+        short: "about {n} commissions per year"
+        params:
+          n: {range: [4, 50]}
+          p: {range: [80, 99]}
+
+  art_proposals:
+    skills: [create sketches, use artistic materials for drawing, select artistic materials to create artworks,
+             articulate artistic proposal, discuss artwork]
+    bullets:
+      - text: "Presented {n} design proposals and sketches to clients per year, with {p}% approved at first review"
+        short: "{n} design proposals per year"
+        params:
+          n: {range: [5, 60]}
+          p: {range: [50, 90], round: 5}
+
+  art_portfolio:
+    skills: [maintain an artistic portfolio]
+    bullets:
+      - text: "Maintained a portfolio of {n} finished works and took part in {m} local exhibitions"
+        short: "a portfolio of {n} finished works"
+        params:
+          n: {range: [8, 80], round: 2}
+          m: {range: [1, 6]}
+
+  art_safety:
+    skills: [use paint safety equipment]
+    bullets:
+      - text: "Applied material-safety procedures on {n} projects with no recorded incidents"
+        short: "{n} projects completed safely"
+        params:
+          n: {range: [4, 50], round: 2}
+
+  dental_exam:
+    skills: [perform dental clinical examination, perform oral health diagnosis]
+    bullets:
+      - text: "Examined and diagnosed about {n} patients per week"
+        short: "about {n} patients examined per week"
+        params:
+          n: {range: [15, 80], round: 5}
+
+  dental_treatment:
+    skills: [treat tooth decay, carry out local anesthesia in dental procedures]
+    bullets:
+      - text: "Performed about {n} restorative treatments per week, with a {p}% patient-reported satisfaction rate"
+        short: "about {n} treatments per week"
+        params:
+          n: {range: [8, 50], round: 2}
+          p: {range: [85, 99]}
+
+  dental_infection:
+    skills: [manage infection control in the facility]
+    bullets:
+      - text: "Completed {n} infection-control audits per year with {p}% compliance"
+        short: "{n} infection-control audits per year"
+        params:
+          n: {range: [4, 24], round: 2}
+          p: {range: [90, 99]}
+
+  dental_counselling:
+    skills: [discuss dental treatment options with patient]
+    bullets:
+      - text: "Counselled about {n} patients per week on treatment options, with {p}% accepting the recommended plan"
+        short: "about {n} patients counselled per week"
+        params:
+          n: {range: [10, 60], round: 5}
+          p: {range: [55, 90], round: 5}
+
+  team_leadership:
+    skills: [lead the dental team, train employees]
+    bullets:
+      - text: "Led a team of {n} staff and trained {m} new colleagues"
+        short: "a team of {n} staff led"
+        params:
+          n: {range: [2, 12]}
+          m: {range: [1, 8]}
+
+  outreach:
+    skills: [organise public oral health programmes]
+    bullets:
+      - text: "Organised {n} public oral-health sessions reaching about {m} people"
+        short: "{n} public health sessions"
+        params:
+          n: {range: [2, 24]}
+          m: {range: [50, 800], round: 50}
+
+  construction_projects:
+    skills: [oversee construction project, manage engineering project, plan engineering activities]
+    bullets:
+      - text: "Oversaw {n} construction projects with a combined value of EGP {m} million, delivered within {p}% of the planned schedule"
+        short: "{n} projects worth EGP {m} million overseen"
+        params:
+          n: {range: [1, 8]}
+          m: {range: [2, 150], round: 2}
+          p: {range: [2, 10], better: low}
+
+  cad:
+    skills: [create CAD drawings, use technical drawing software, technical drawings]
+    bullets:
+      - text: "Produced about {n} CAD drawings per month, with {p}% approved without revision"
+        short: "about {n} CAD drawings per month"
+        params:
+          n: {range: [8, 60], round: 2}
+          p: {range: [70, 98], round: 2}
+
+  site_safety:
+    skills: [ensure compliance with safety legislation]
+    bullets:
+      - text: "Performed {n} site safety inspections per month with zero lost-time incidents"
+        short: "{n} site inspections per month"
+        params:
+          n: {range: [2, 20]}
+
+  coordination:
+    skills: [liaise with architects]
+    bullets:
+      - text: "Coordinated with {n} architects and consultants across {m} active projects"
+        short: "{n} architects and consultants coordinated"
+        params:
+          n: {range: [2, 12]}
+          m: {range: [1, 8]}
+
+  studies:
+    skills: [execute feasibility study, assess environmental impact]
+    bullets:
+      - text: "Completed {n} feasibility and impact studies, each delivered within {m} weeks"
+        short: "{n} feasibility studies"
+        params:
+          n: {range: [1, 10]}
+          m: {range: [2, 10], better: low}
+
+  surveying:
+    skills: [use geographic information systems, surveying, conduct field work]
+    bullets:
+      - text: "Surveyed and mapped {n} sites per year, with positional accuracy within {m} cm"
+        short: "{n} sites surveyed per year"
+        params:
+          n: {range: [3, 40]}
+          m: {range: [2, 20], better: low}
+
+
+# Used for any skill that no family above covers (so a new occupation never breaks generation).
+fallback:
+  bullets:
+    - text: "Regularly worked on tasks involving {skill}, about {n} per week"
+      params:
+        n: {range: [5, 60], round: 5}
+
+
+# Fields used for every occupation that has no block of its own.
+default_occupation:
+  focus: [day-to-day operations, customer support, team support]
+  earlier_roles: []
+  organisations:
+    - {type: "private company", employees: [20, 300], round: 10}
+  team: [3, 12]
+  projects: []
+  training: [workplace procedures, customer care, health and safety at work]
+
+
+occupations:
+
+  administrative_assistant:
+    focus: [office administration, document management, scheduling, business correspondence]
+    earlier_roles: [Office Assistant, Secretary, Data Entry Clerk, Receptionist]
+    organisations:
+      - {type: "private company", employees: [30, 400], round: 10}
+      - {type: "public-sector office", employees: [50, 600], round: 10}
+      - {type: "trading company", employees: [15, 150], round: 5}
+    team: [3, 12]
+    training: [office software, business writing, records management]
+    projects:
+      - title: Document archive digitisation
+        uses: [documents]
+        text: "Led the digitisation of {n} paper files into a searchable archive, cutting retrieval time by {p}%"
+        params:
+          n: {range: [500, 6000], round: 100}
+          p: {range: [30, 75], round: 5}
+      - title: Supplies tracking sheet
+        uses: [supplies, office_software]
+        text: "Built a spreadsheet to track {n} supply items across {m} departments, reducing over-ordering by {p}%"
+        params:
+          n: {range: [60, 500], round: 10}
+          m: {range: [2, 8]}
+          p: {range: [10, 40], round: 5}
+      - title: Annual staff event
+        uses: [events_travel, scheduling]
+        text: "Coordinated an annual event for {n} employees on a budget of EGP {m}, with {p}% positive feedback"
+        params:
+          n: {range: [30, 300], round: 10}
+          m: {range: [10000, 80000], round: 5000}
+          p: {range: [75, 98]}
+
+  receptionist:
+    focus: [front-desk operations, visitor management, appointment scheduling, telephone communication]
+    earlier_roles: [Front Desk Assistant, Call Handler, Office Assistant]
+    organisations:
+      - {type: "private clinic", employees: [15, 120], round: 5}
+      - {type: "hotel", employees: [40, 300], round: 10}
+      - {type: "corporate office", employees: [50, 500], round: 10}
+    team: [2, 8]
+    training: [customer care, telephone etiquette, appointment systems]
+    projects:
+      - title: Visitor registration system
+        uses: [front_desk, records]
+        text: "Introduced a digital visitor log for about {n} visitors per week, cutting check-in time by {p}%"
+        params:
+          n: {range: [50, 600], round: 25}
+          p: {range: [20, 60], round: 5}
+      - title: Appointment reminder process
+        uses: [front_desk, phone_contact]
+        text: "Set up reminder calls for {n} appointments per week, bringing no-shows down by {p}%"
+        params:
+          n: {range: [30, 250], round: 10}
+          p: {range: [15, 50], round: 5}
+
+  customer_service_representative:
+    focus: [customer support, complaint handling, order processing, refund handling]
+    earlier_roles: [Call Centre Agent, Customer Support Assistant, Front Desk Assistant]
+    organisations:
+      - {type: "contact centre", employees: [40, 500], round: 10}
+      - {type: "telecom company", employees: [200, 2000], round: 50}
+      - {type: "online retailer", employees: [30, 400], round: 10}
+    team: [5, 25]
+    training: [customer care, conflict management, CRM systems]
+    projects:
+      - title: Customer feedback survey
+        uses: [satisfaction, crm_knowledge]
+        text: "Ran a feedback survey with {n} customers and used the results to raise satisfaction by {p} points"
+        params:
+          n: {range: [100, 1500], round: 50}
+          p: {range: [3, 15]}
+      - title: Frequently-asked-questions guide
+        uses: [crm_knowledge, phone_contact]
+        text: "Wrote a guide covering {n} common questions, which reduced average call time by {p}%"
+        params:
+          n: {range: [15, 80], round: 5}
+          p: {range: [8, 30]}
+      - title: Complaint tracking
+        uses: [complaints, orders_refunds]
+        text: "Built a tracker for {n} open complaints per month, shortening average resolution time by {p}%"
+        params:
+          n: {range: [20, 200], round: 10}
+          p: {range: [10, 40], round: 5}
+
+  office_clerk:
+    focus: [general clerical work, business correspondence, records management, mail handling]
+    earlier_roles: [Filing Clerk, Office Assistant, Mail Clerk]
+    organisations:
+      - {type: "private company", employees: [20, 300], round: 10}
+      - {type: "government office", employees: [50, 800], round: 10}
+    team: [3, 10]
+    training: [office software, records management, business writing]
+    projects:
+      - title: Filing system redesign
+        uses: [documents]
+        text: "Reorganised a filing system of {n} folders, cutting average search time by {p}%"
+        params:
+          n: {range: [200, 3000], round: 50}
+          p: {range: [20, 65], round: 5}
+      - title: Mail tracking log
+        uses: [mail_packages, correspondence]
+        text: "Created a log for about {n} mail items per week, reducing lost items to under {p}%"
+        params:
+          n: {range: [60, 600], round: 20}
+          p: {range: [1, 5], better: low}
+
+  data_entry_clerk:
+    focus: [data entry, data quality, records management, database upkeep]
+    earlier_roles: [Records Assistant, Office Clerk, Typist]
+    organisations:
+      - {type: "private company", employees: [20, 300], round: 10}
+      - {type: "research centre", employees: [30, 250], round: 10}
+      - {type: "bank branch network", employees: [100, 1000], round: 50}
+    team: [3, 15]
+    training: [data management, spreadsheet software, information security]
+    projects:
+      - title: Records migration
+        uses: [data_entry]
+        text: "Migrated {n} paper records into a new database with {p}% accuracy after validation"
+        params:
+          n: {range: [2000, 40000], round: 500}
+          p: {range: [95, 99]}
+      - title: Data quality clean-up
+        uses: [data_entry, office_software]
+        text: "Cleaned a dataset of {n} entries and removed {p}% duplicate or incorrect rows"
+        params:
+          n: {range: [1000, 30000], round: 500}
+          p: {range: [4, 22]}
+
+  accountant:
+    focus: [bookkeeping, tax preparation, financial reporting, account reconciliation]
+    earlier_roles: [Accounts Assistant, Bookkeeper, Accounting Clerk]
+    organisations:
+      - {type: "accounting firm", employees: [10, 120], round: 5}
+      - {type: "manufacturing company", employees: [80, 800], round: 10}
+      - {type: "trading company", employees: [20, 250], round: 10}
+    team: [2, 10]
+    training: [tax regulations, accounting software, financial reporting standards]
+    projects:
+      - title: Month-end close improvement
+        uses: [statements, ledgers]
+        text: "Redesigned the month-end process for {n} accounts, shortening the close by {m} working days"
+        params:
+          n: {range: [20, 300], round: 10}
+          m: {range: [1, 6]}
+      - title: Budget review
+        uses: [budgets, client_accounts]
+        text: "Reviewed budgets of EGP {n} million across {m} departments and identified savings of {p}%"
+        params:
+          n: {range: [1, 40]}
+          m: {range: [2, 10]}
+          p: {range: [2, 12]}
+
+  sales_assistant:
+    focus: [retail sales, customer advice, stock control, product display]
+    earlier_roles: [Shop Assistant, Cashier, Stock Assistant]
+    organisations:
+      - {type: "retail store", employees: [8, 80], round: 2}
+      - {type: "supermarket", employees: [40, 250], round: 10}
+      - {type: "electronics shop", employees: [6, 40], round: 2}
+    team: [3, 14]
+    training: [customer care, product knowledge, point-of-sale systems]
+    projects:
+      - title: Seasonal promotion
+        uses: [selling, retail_floor]
+        text: "Set up a seasonal promotion across {n} products that raised weekly sales by {p}%"
+        params:
+          n: {range: [20, 300], round: 10}
+          p: {range: [5, 30]}
+      - title: Stock count
+        uses: [retail_stock, supplies]
+        text: "Took part in a full stock count of {n} product lines, finding and fixing discrepancies in {p}% of them"
+        params:
+          n: {range: [300, 4000], round: 100}
+          p: {range: [1, 6], better: low}
+
+  cashier:
+    focus: [checkout operations, payment handling, customer service, cash reconciliation]
+    earlier_roles: [Sales Assistant, Shop Assistant, Customer Service Assistant]
+    organisations:
+      - {type: "supermarket", employees: [40, 250], round: 10}
+      - {type: "pharmacy chain", employees: [20, 150], round: 5}
+      - {type: "retail store", employees: [8, 80], round: 2}
+    team: [3, 12]
+    training: [point-of-sale systems, cash handling, customer care]
+    projects:
+      - title: Queue time improvement
+        uses: [cash_payments, retail_floor]
+        text: "Helped reorganise {n} checkout lanes, cutting average waiting time by {p}%"
+        params:
+          n: {range: [2, 12]}
+          p: {range: [10, 40], round: 5}
+
+  welder:
+    focus: [metal fabrication, arc welding, gas welding, weld inspection]
+    earlier_roles: [Welder's Assistant, Metal Fabricator, Workshop Assistant]
+    organisations:
+      - {type: "metal workshop", employees: [8, 80], round: 2}
+      - {type: "fabrication company", employees: [30, 300], round: 10}
+    team: [2, 10]
+    training: [welding safety, blueprint reading, quality inspection]
+    projects:
+      - title: Steel frame fabrication
+        uses: [welding, welding_drawings]
+        text: "Fabricated {n} steel frames, with {p}% passing inspection at first review"
+        params:
+          n: {range: [5, 120], round: 5}
+          p: {range: [85, 99]}
+      - title: Rework reduction
+        uses: [welding_inspection, welding_materials]
+        text: "Introduced a pre-weld check that cut rework on {n} components by {p}%"
+        params:
+          n: {range: [30, 400], round: 10}
+          p: {range: [10, 45], round: 5}
+
+  decorative_painter:
+    focus: [decorative painting, commissioned artwork, surface finishing, furniture decoration]
+    earlier_roles: [Painter's Assistant, Art Studio Assistant, Craft Assistant]
+    organisations:
+      - {type: "art studio", employees: [3, 25]}
+      - {type: "interior decoration company", employees: [10, 120], round: 5}
+    team: [2, 8]
+    training: [colour theory, material safety, client presentation]
+    projects:
+      - title: Mural commission
+        uses: [artwork, art_proposals]
+        text: "Painted a mural of {n} square metres for a client"
+        params:
+          n: {range: [6, 80], round: 2}
+      - title: Group exhibition
+        uses: [art_portfolio, artwork]
+        text: "Prepared {n} works for a group exhibition attended by about {m} visitors"
+        params:
+          n: {range: [4, 30]}
+          m: {range: [100, 1500], round: 50}
+
+  dental_practitioner:
+    focus: [general dentistry, patient diagnosis, restorative treatment, infection control]
+    earlier_roles: [Dental Assistant, Clinic Dentist, Associate Dentist]
+    organisations:
+      - {type: "private dental clinic", employees: [4, 30]}
+      - {type: "university dental hospital", employees: [60, 400], round: 10}
+    team: [2, 10]
+    training: [infection control, restorative dentistry, patient communication]
+    projects:
+      - title: Patient recall programme
+        uses: [dental_counselling, records]
+        text: "Set up a recall programme for {n} patients that raised return visits by {p}%"
+        params:
+          n: {range: [100, 1500], round: 50}
+          p: {range: [10, 40], round: 5}
+      - title: Oral health campaign
+        uses: [outreach, dental_exam]
+        text: "Ran a school oral-health campaign and screened {n} children"
+        params:
+          n: {range: [50, 800], round: 50}
+
+  civil_engineer:
+    focus: [construction project delivery, site design, technical drawing, site safety]
+    earlier_roles: [Site Engineer, Junior Design Engineer, Design Assistant]
+    organisations:
+      - {type: "construction company", employees: [40, 600], round: 10}
+      - {type: "engineering consultancy", employees: [15, 200], round: 5}
+    team: [3, 15]
+    training: [structural design software, site safety, project management]
+    projects:
+      - title: Residential building design
+        uses: [cad, construction_projects]
+        text: "Contributed to the design of a {n}-storey residential building with {m} units, within a budget of EGP {p} million"
+        params:
+          n: {range: [3, 14]}
+          m: {range: [6, 80], round: 2}
+          p: {range: [5, 120], round: 5}
+      - title: Site survey
+        uses: [surveying, studies]
+        text: "Surveyed {n} plots and delivered the results with positional accuracy within {p} cm"
+        params:
+          n: {range: [3, 30]}
+          p: {range: [2, 20], better: low}
+
+
+# Written once per CV, built from the numbers already generated for the main role,
+# so the summary and the experience section always agree.
+#   {title}       main job title            {years}   e.g. "3 years" or "6 months"
+#   {focus}       two or three work areas   {track}   the candidate's own headline figures
+#   {strengths}   their highest-level skills, in the wording the candidate used
+summary_patterns:
+  - "{title} with {years} of experience in {focus}. Track record: {track}. Strongest skills: {strengths}."
+  - "Reliable {title} bringing {years} of experience in {focus}. Key figures: {track}. Core strengths: {strengths}."
+  - "{title}: {years} of hands-on work in {focus}. Track record includes {track}. Key skills: {strengths}."
+
+# Same wording when the CV has no headline figures to quote.
+summary_patterns_no_track:
+  - "{title} with {years} of experience in {focus}. Strongest skills: {strengths}."
+  - "Reliable {title} bringing {years} of experience in {focus}. Core strengths: {strengths}."
+
+
+# Awards and training lines. {topic} comes from the occupation's `training` list.
+awards:
+  - text: "Completed a {h}-hour training programme in {topic}"
+    params:
+      h: {range: [16, 120], round: 8}
+  - text: "Recognised as employee of the quarter among {n} staff"
+    params:
+      n: {range: [20, 200], round: 10}
+  - text: "Awarded a performance bonus after exceeding monthly targets by {p}% for {m} consecutive months"
+    params:
+      p: {range: [5, 25], round: 5}
+      m: {range: [3, 9]}
+  - text: "Received a certificate in {topic} after a {h}-hour course"
+    params:
+      h: {range: [20, 160], round: 10}
+  - text: "Rated {p}% positive in an annual customer and colleague feedback review"
+    params:
+      p: {range: [82, 98]}

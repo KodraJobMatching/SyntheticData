@@ -36,6 +36,7 @@ from pathlib import Path
 import yaml
 from jsonschema import Draft7Validator
 
+import cv_content
 from ability_model import (
     rng_for,
     load_items,
@@ -670,7 +671,7 @@ def vary_skill_wording(rng, skill_name, alias_map):
     return name
 
 
-def generate_candidate_skills(
+def draw_candidate_skills(
     seed,
     index,
     template,
@@ -680,8 +681,12 @@ def generate_candidate_skills(
     """
     Generate candidate skills from the past occupation's ESCO skills.
 
-    Output schema:
-        [{"name": "...", "level": 1-5}, ...]
+    Returns (skills, canonical_names, experience_years):
+        skills           [{"name": "...", "level": 1-5}, ...]   (the public field)
+        canonical_names  the registry name behind each skill, same order
+        experience_years the experience value that sets the levels; the CV uses the same
+                         number so years of experience and skill levels agree
+    The random draws are identical to the original function, so skills do not change.
     """
 
     rng = rng_for(seed, "cand", index, "skills")
@@ -689,7 +694,7 @@ def generate_candidate_skills(
     essential, optional = get_template_skills(template)
 
     if not essential and not optional:
-        return []
+        return [], [], 0
 
     settings = cfg.get("candidate_skills", {})
 
@@ -737,14 +742,23 @@ def generate_candidate_skills(
         level = int(round(base_level + rng.choice([-1, 0, 0, 0, 1])))
         level = max(1, min(5, level))
 
-        skills.append({
+        skills.append((skill, {
             "name": vary_skill_wording(rng, skill, alias_map),
             "level": level,
-        })
+        }))
 
-    rng.shuffle(skills)
+    rng.shuffle(skills)   # shuffles the pairs; the permutation does not depend on the items
 
-    return skills
+    return (
+        [entry for _, entry in skills],
+        [canonical for canonical, _ in skills],
+        experience_years,
+    )
+
+
+def generate_candidate_skills(seed, index, template, general_skills, cfg):
+    """Public skills only (original interface)."""
+    return draw_candidate_skills(seed, index, template, general_skills, cfg)[0]
 
 
 # ---------------------------------------------------------------------
@@ -763,7 +777,9 @@ def cv_settings(cfg):
         "awards_probability": 0.20,
         "sparse_probability": 0.12,
         "no_text_probability": 0.04,
-        **(cfg.get("cv_generation", {}) or {}),
+        # Only cv_generation.legacy can change these. The top-level cv_generation keys
+        # belong to the rich mode (generator/cv_content.py).
+        **(((cfg.get("cv_generation") or {}).get("legacy")) or {}),
     }
 
 
@@ -842,6 +858,48 @@ def generate_cv_text(
         result["awards"] = rng.choice(awards)
 
     return result
+
+
+def generate_cv(
+    seed,
+    index,
+    occupation,
+    occupation_key,
+    template,
+    skills,
+    canonical_skills,
+    experience_years,
+    cfg,
+    cv_templates,
+):
+    """
+    Returns (cv_text, cv_facts).
+
+    cv_generation.mode = rich    -> summary + quantified roles/projects/awards (cv_content.py)
+    cv_generation.mode = legacy  -> the original three-sentence CV, cv_facts is None
+    """
+
+    mode = (cfg.get("cv_generation") or {}).get("mode", "rich")
+
+    if mode == "legacy":
+        return generate_cv_text(seed, index, occupation, template, skills, cfg), None
+
+    if mode != "rich":
+        raise SystemExit(f"cv_generation.mode must be 'rich' or 'legacy', not {mode!r}")
+
+    titles = list((template or {}).get("titles") or [])
+
+    return cv_content.generate_rich_cv(
+        seed,
+        index,
+        occupation_key,
+        titles,
+        skills,
+        canonical_skills,
+        experience_years,
+        cfg,
+        cv_templates,
+    )
 
 
 # ---------------------------------------------------------------------
@@ -1168,6 +1226,7 @@ def run_consistency_checks(cv_text, capabilities):
     return (
         check_whodas_consistency(capabilities)
         + check_cv_consistency(cv_text, capabilities)
+        + cv_content.check_cv_text(cv_text)
     )
 
 
@@ -1267,6 +1326,10 @@ def apply_edge_case(clean, truth, edge_case, items):
 
     elif kind == "empty_skills":
         clean["skills"] = []
+        # The case is "empty skills and CV": a CV cannot describe skills the record does not have.
+        for key in clean["cv_text"]:
+            clean["cv_text"][key] = None
+        truth.pop("cv_facts", None)
 
     elif kind == "very_long_cv":
         long_text = (
@@ -1278,6 +1341,9 @@ def apply_edge_case(clean, truth, edge_case, items):
         clean["cv_text"]["experience"] = long_text
         clean["cv_text"]["projects"] = long_text
         clean["cv_text"]["awards"] = long_text
+        if "summary" in clean["cv_text"]:
+            clean["cv_text"]["summary"] = None
+        truth.pop("cv_facts", None)   # the facts no longer describe this text
 
     elif kind == "conflicting_values":
         # Deliberately create a contradiction for testing the checker.
@@ -1315,7 +1381,8 @@ def apply_edge_case(clean, truth, edge_case, items):
 # Candidate assembly
 # ---------------------------------------------------------------------
 
-def build_candidate(index, reg, cfg, personas, items, templates,general_skills, edge_cases):
+def build_candidate(index, reg, cfg, personas, items, templates, general_skills, edge_cases,
+                    cv_templates=None):
 
     seed = cfg.get("seed", 42)
     cid = f"cand_{index:04d}"
@@ -1366,7 +1433,7 @@ def build_candidate(index, reg, cfg, personas, items, templates,general_skills, 
         )
     )
 
-    skills = generate_candidate_skills(
+    skills, canonical_skills, experience_years = draw_candidate_skills(
         seed,
         index,
         occupation_template,
@@ -1374,14 +1441,18 @@ def build_candidate(index, reg, cfg, personas, items, templates,general_skills, 
         cfg,
     )
 
-    # 5. Generate CV text.
-    cv_text = generate_cv_text(
+    # 5. Generate CV text (and, in rich mode, the structured facts behind it).
+    cv_text, cv_facts = generate_cv(
         seed,
         index,
         occupation,
+        occupation_key,
         occupation_template,
         skills,
+        canonical_skills,
+        experience_years,
         cfg,
+        cv_templates,
     )
 
     # 6. Select persona alternatives.
@@ -1485,6 +1556,10 @@ def build_candidate(index, reg, cfg, personas, items, templates,general_skills, 
         "consistency_warnings": [],
     }
 
+    if cv_facts is not None:
+        # Private: every number and role behind the CV text, for scoring CV extraction.
+        truth["cv_facts"] = cv_facts
+
     # 9. Apply any scripted edge case assigned to this candidate.
     for edge_case in edge_cases:
         if int(edge_case.get("candidate_index", -1)) == index:
@@ -1499,6 +1574,9 @@ def build_candidate(index, reg, cfg, personas, items, templates,general_skills, 
     truth["consistency_warnings"] = run_consistency_checks(
         clean["cv_text"],
         clean["capabilities"],
+    ) + cv_content.check_cv_facts(
+        truth.get("cv_facts"),
+        clean["skills"],
     )
 
     return clean, truth
@@ -1584,6 +1662,19 @@ def generate_all(root, count=None):
 
     templates, general_skills = load_job_templates(root)
 
+    cv_templates = None
+    cv_mode = (cfg.get("cv_generation") or {}).get("mode", "rich")
+    if cv_mode == "rich":
+        cv_templates = cv_content.load_cv_templates(root)
+        covered, missing = cv_content.coverage(cv_templates, templates)
+        print(
+            f"CV mode: rich. Quantified bullets cover {covered} of "
+            f"{covered + len(missing)} template skills "
+            f"({len(missing)} fall back to the generic bullet)."
+        )
+    else:
+        print(f"CV mode: {cv_mode}.")
+
     items = load_items(reg)
     validator = make_validator(root)
 
@@ -1629,6 +1720,7 @@ def generate_all(root, count=None):
             templates=templates,
             general_skills=general_skills,
             edge_cases=edge_cases,
+            cv_templates=cv_templates,
         )
 
         validate_or_stop(
