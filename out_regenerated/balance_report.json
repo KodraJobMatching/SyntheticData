@@ -1,0 +1,681 @@
+{
+  "mapping_document": "questionnaire_dimension_mapping.md",
+  "seed": 20261217,
+  "target_tolerance_pp": 10.0,
+  "scalar_classes": [
+    "far_fail",
+    "near_fail",
+    "near_pass",
+    "comfortable_pass"
+  ],
+  "set_classes": [
+    "full_match",
+    "partial_high",
+    "partial_low",
+    "no_match"
+  ],
+  "targets": {
+    "scalar": {
+      "far_fail": 0.25,
+      "near_fail": 0.25,
+      "near_pass": 0.25,
+      "comfortable_pass": 0.25
+    },
+    "binary": {
+      "D08": {
+        "pass": 0.65,
+        "fail": 0.35
+      }
+    },
+    "set": {
+      "full_match": 0.25,
+      "partial_high": 0.25,
+      "partial_low": 0.25,
+      "no_match": 0.25
+    }
+  },
+  "all_assessable_dimensions_within_tolerance": true,
+  "dimensions": {
+    "D01": {
+      "kind": "scalar",
+      "status": "assessable",
+      "total_pairs": 9520,
+      "class_counts": {
+        "far_fail": 2380,
+        "near_fail": 2380,
+        "near_pass": 2380,
+        "comfortable_pass": 2380
+      },
+      "class_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "pass_count": 4760,
+      "pass_pct": 50.0,
+      "fail_pct": 50.0,
+      "target_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.0,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 2448,
+        "candidate_missing_evidence_pairs": 16490,
+        "job_not_applicable_pairs": 17442
+      }
+    },
+    "D02": {
+      "kind": "scalar",
+      "status": "assessable",
+      "total_pairs": 9184,
+      "class_counts": {
+        "far_fail": 2352,
+        "near_fail": 2128,
+        "near_pass": 1904,
+        "comfortable_pass": 2800
+      },
+      "class_pct": {
+        "far_fail": 25.61,
+        "near_fail": 23.171,
+        "near_pass": 20.732,
+        "comfortable_pass": 30.488
+      },
+      "pass_count": 4704,
+      "pass_pct": 51.22,
+      "fail_pct": 48.78,
+      "target_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 5.488,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 3366,
+        "candidate_missing_evidence_pairs": 15908,
+        "job_not_applicable_pairs": 17442
+      }
+    },
+    "D03": {
+      "kind": "set",
+      "status": "assessable",
+      "total_pairs": 23868,
+      "class_counts": {
+        "full_match": 5967,
+        "partial_high": 5967,
+        "partial_low": 5967,
+        "no_match": 5967
+      },
+      "class_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "pass_count": 17901,
+      "pass_pct": 75.0,
+      "fail_pct": 25.0,
+      "target_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.0,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 5508,
+        "candidate_missing_evidence_pairs": 0,
+        "job_not_applicable_pairs": 16524
+      }
+    },
+    "D04": {
+      "kind": "scalar",
+      "status": "assessable",
+      "total_pairs": 23850,
+      "class_counts": {
+        "far_fail": 5962,
+        "near_fail": 5962,
+        "near_pass": 5781,
+        "comfortable_pass": 6145
+      },
+      "class_pct": {
+        "far_fail": 24.998,
+        "near_fail": 24.998,
+        "near_pass": 24.239,
+        "comfortable_pass": 25.765
+      },
+      "pass_count": 11926,
+      "pass_pct": 50.004,
+      "fail_pct": 49.996,
+      "target_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.765,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 1836,
+        "candidate_missing_evidence_pairs": 3690,
+        "job_not_applicable_pairs": 16524
+      }
+    },
+    "D05": {
+      "kind": "scalar",
+      "status": "assessable",
+      "total_pairs": 9520,
+      "class_counts": {
+        "far_fail": 2380,
+        "near_fail": 2380,
+        "near_pass": 2380,
+        "comfortable_pass": 2380
+      },
+      "class_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "pass_count": 4760,
+      "pass_pct": 50.0,
+      "fail_pct": 50.0,
+      "target_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.0,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 2448,
+        "candidate_missing_evidence_pairs": 16490,
+        "job_not_applicable_pairs": 17442
+      }
+    },
+    "D06": {
+      "kind": "scalar",
+      "status": "assessable",
+      "total_pairs": 39168,
+      "class_counts": {
+        "far_fail": 9792,
+        "near_fail": 9792,
+        "near_pass": 9792,
+        "comfortable_pass": 9792
+      },
+      "class_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "pass_count": 19584,
+      "pass_pct": 50.0,
+      "fail_pct": 50.0,
+      "target_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.0,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 6732,
+        "candidate_missing_evidence_pairs": 0,
+        "job_not_applicable_pairs": 0
+      }
+    },
+    "D07": {
+      "kind": "scalar",
+      "status": "assessable",
+      "total_pairs": 9184,
+      "class_counts": {
+        "far_fail": 2295,
+        "near_fail": 2296,
+        "near_pass": 2297,
+        "comfortable_pass": 2296
+      },
+      "class_pct": {
+        "far_fail": 24.989,
+        "near_fail": 25.0,
+        "near_pass": 25.011,
+        "comfortable_pass": 25.0
+      },
+      "pass_count": 4593,
+      "pass_pct": 50.011,
+      "fail_pct": 49.989,
+      "target_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.011,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 3366,
+        "candidate_missing_evidence_pairs": 15908,
+        "job_not_applicable_pairs": 17442
+      }
+    },
+    "D08": {
+      "kind": "binary",
+      "status": "assessable",
+      "total_pairs": 40392,
+      "class_counts": {
+        "pass": 26214,
+        "fail": 14178
+      },
+      "class_pct": {
+        "pass": 64.899,
+        "fail": 35.101
+      },
+      "pass_count": 26214,
+      "pass_pct": 64.899,
+      "fail_pct": 35.101,
+      "target_pct": {
+        "pass": 65.0,
+        "fail": 35.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.101,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 5508,
+        "candidate_missing_evidence_pairs": 0,
+        "job_not_applicable_pairs": 0
+      }
+    },
+    "D09": {
+      "kind": "unassessable",
+      "status": "job_only_unassessable",
+      "reason": "No valid candidate-side evidence in the retained questionnaire/schema scope.",
+      "job_rows": {
+        "known": 61,
+        "unknown": 32,
+        "absent": 57
+      }
+    },
+    "D10": {
+      "kind": "unassessable",
+      "status": "job_only_unassessable",
+      "reason": "No valid candidate-side evidence in the retained questionnaire/schema scope.",
+      "job_rows": {
+        "known": 54,
+        "unknown": 39,
+        "absent": 57
+      }
+    },
+    "D11": {
+      "kind": "unassessable",
+      "status": "job_only_unassessable",
+      "reason": "No valid candidate-side evidence in the retained questionnaire/schema scope.",
+      "job_rows": {
+        "known": 110,
+        "unknown": 40,
+        "absent": 0
+      }
+    },
+    "D12": {
+      "kind": "unassessable",
+      "status": "job_only_unassessable",
+      "reason": "No valid candidate-side evidence in the retained questionnaire/schema scope.",
+      "job_rows": {
+        "known": 95,
+        "unknown": 55,
+        "absent": 0
+      }
+    },
+    "D13": {
+      "kind": "unassessable",
+      "status": "job_only_unassessable",
+      "reason": "No valid candidate-side evidence in the retained questionnaire/schema scope.",
+      "job_rows": {
+        "known": 104,
+        "unknown": 46,
+        "absent": 0
+      }
+    },
+    "D14": {
+      "kind": "set",
+      "status": "assessable",
+      "total_pairs": 22644,
+      "class_counts": {
+        "full_match": 5658,
+        "partial_high": 5664,
+        "partial_low": 5664,
+        "no_match": 5658
+      },
+      "class_pct": {
+        "full_match": 24.987,
+        "partial_high": 25.013,
+        "partial_low": 25.013,
+        "no_match": 24.987
+      },
+      "pass_count": 16986,
+      "pass_pct": 75.013,
+      "fail_pct": 24.987,
+      "target_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.013,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 6732,
+        "candidate_missing_evidence_pairs": 0,
+        "job_not_applicable_pairs": 16524
+      }
+    },
+    "D15": {
+      "kind": "set",
+      "status": "assessable",
+      "total_pairs": 37944,
+      "class_counts": {
+        "full_match": 9486,
+        "partial_high": 9486,
+        "partial_low": 9486,
+        "no_match": 9486
+      },
+      "class_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "pass_count": 28458,
+      "pass_pct": 75.0,
+      "fail_pct": 25.0,
+      "target_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.0,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 7956,
+        "candidate_missing_evidence_pairs": 0,
+        "job_not_applicable_pairs": 0
+      }
+    },
+    "D16": {
+      "kind": "set",
+      "status": "assessable",
+      "total_pairs": 36720,
+      "class_counts": {
+        "full_match": 9180,
+        "partial_high": 9180,
+        "partial_low": 9180,
+        "no_match": 9180
+      },
+      "class_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "pass_count": 27540,
+      "pass_pct": 75.0,
+      "fail_pct": 25.0,
+      "target_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "tolerance_pp": 10.0,
+      "max_abs_deviation_pp": 0.0,
+      "within_tolerance": true,
+      "excluded": {
+        "job_unknown_or_absent_pairs": 9180,
+        "candidate_missing_evidence_pairs": 0,
+        "job_not_applicable_pairs": 0
+      }
+    },
+    "D17": {
+      "kind": "unassessable",
+      "status": "job_only_unassessable",
+      "reason": "No valid candidate-side evidence in the retained questionnaire/schema scope.",
+      "job_rows": {
+        "known": 131,
+        "unknown": 19,
+        "absent": 0
+      }
+    },
+    "D18": {
+      "kind": "out_of_scope",
+      "status": "out_of_scope_absent",
+      "reason": "D18 is not modeled and was not added."
+    }
+  },
+  "scalar_calibration": {
+    "D01": {
+      "item": "PC01",
+      "candidate_count": 112,
+      "known_job_count": 85,
+      "target_pairs": 9520,
+      "expected_class_counts": {
+        "far_fail": 2380,
+        "near_fail": 2380,
+        "near_pass": 2380,
+        "comfortable_pass": 2380
+      },
+      "expected_class_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "distinct_values": 8,
+      "initial_max_deviation_pp": 0.0,
+      "job_side_recalibrated": false
+    },
+    "D02": {
+      "item": "PC06",
+      "candidate_count": 112,
+      "known_job_count": 82,
+      "target_pairs": 9184,
+      "expected_class_counts": {
+        "far_fail": 2352,
+        "near_fail": 2128,
+        "near_pass": 1904,
+        "comfortable_pass": 2800
+      },
+      "expected_class_pct": {
+        "far_fail": 25.61,
+        "near_fail": 23.171,
+        "near_pass": 20.732,
+        "comfortable_pass": 30.488
+      },
+      "distinct_values": 1,
+      "initial_max_deviation_pp": 5.488,
+      "job_side_recalibrated": false
+    },
+    "D04": {
+      "item": "OF01",
+      "candidate_count": 265,
+      "known_job_count": 90,
+      "target_pairs": 23850,
+      "expected_class_counts": {
+        "far_fail": 5962,
+        "near_fail": 5962,
+        "near_pass": 5781,
+        "comfortable_pass": 6145
+      },
+      "expected_class_pct": {
+        "far_fail": 24.998,
+        "near_fail": 24.998,
+        "near_pass": 24.239,
+        "comfortable_pass": 25.765
+      },
+      "distinct_values": 5,
+      "initial_max_deviation_pp": 0.765,
+      "job_side_recalibrated": false
+    },
+    "D05": {
+      "item": "PC24",
+      "candidate_count": 112,
+      "known_job_count": 85,
+      "target_pairs": 9520,
+      "expected_class_counts": {
+        "far_fail": 2380,
+        "near_fail": 2380,
+        "near_pass": 2380,
+        "comfortable_pass": 2380
+      },
+      "expected_class_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      },
+      "distinct_values": 6,
+      "initial_max_deviation_pp": 0.0,
+      "job_side_recalibrated": false
+    },
+    "D07": {
+      "item": "PC11",
+      "candidate_count": 112,
+      "known_job_count": 82,
+      "target_pairs": 9184,
+      "expected_class_counts": {
+        "far_fail": 2295,
+        "near_fail": 2296,
+        "near_pass": 2297,
+        "comfortable_pass": 2296
+      },
+      "expected_class_pct": {
+        "far_fail": 24.989,
+        "near_fail": 25.0,
+        "near_pass": 25.011,
+        "comfortable_pass": 25.0
+      },
+      "distinct_values": 3,
+      "initial_max_deviation_pp": 12.358,
+      "job_side_recalibrated": true
+    },
+    "D06": {
+      "candidate_count": 306,
+      "known_job_count": 128,
+      "job_side_recalibrated": true,
+      "expected_class_counts": {
+        "far_fail": 9792,
+        "near_fail": 9792,
+        "near_pass": 9792,
+        "comfortable_pass": 9792
+      },
+      "expected_class_pct": {
+        "far_fail": 25.0,
+        "near_fail": 25.0,
+        "near_pass": 25.0,
+        "comfortable_pass": 25.0
+      }
+    }
+  },
+  "set_calibration": {
+    "D14": {
+      "candidate_count": 306,
+      "known_job_count": 74,
+      "expected_class_counts": {
+        "full_match": 5658,
+        "partial_high": 5664,
+        "partial_low": 5664,
+        "no_match": 5658
+      },
+      "expected_class_pct": {
+        "full_match": 24.987,
+        "partial_high": 25.013,
+        "partial_low": 25.013,
+        "no_match": 24.987
+      },
+      "distinct_profiles": 3
+    },
+    "D03": {
+      "candidate_count": 306,
+      "known_job_count": 78,
+      "expected_class_counts": {
+        "full_match": 5967,
+        "partial_high": 5967,
+        "partial_low": 5967,
+        "no_match": 5967
+      },
+      "expected_class_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "distinct_profiles": 10
+    },
+    "D15": {
+      "candidate_count": 306,
+      "known_job_count": 124,
+      "expected_class_counts": {
+        "full_match": 9486,
+        "partial_high": 9486,
+        "partial_low": 9486,
+        "no_match": 9486
+      },
+      "expected_class_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "distinct_profiles": 6
+    },
+    "D16": {
+      "candidate_count": 306,
+      "known_job_count": 120,
+      "nonvisual_candidates": 129,
+      "visual_candidates": 177,
+      "expected_class_counts": {
+        "full_match": 9180,
+        "partial_high": 9180,
+        "partial_low": 9180,
+        "no_match": 9180
+      },
+      "expected_class_pct": {
+        "full_match": 25.0,
+        "partial_high": 25.0,
+        "partial_low": 25.0,
+        "no_match": 25.0
+      },
+      "distinct_profiles": 15
+    }
+  },
+  "d08_job_calibration": {
+    "known_jobs": 132,
+    "unknown_or_absent_jobs": 18,
+    "true_jobs": 30,
+    "false_jobs": 102,
+    "candidate_needs_step_free": 139,
+    "candidate_no_step_free_need": 167,
+    "candidate_unknown_need": 0,
+    "expected_pass_pairs": 26214,
+    "expected_total_evidence_pairs": 40392,
+    "expected_pass_pct": 64.899
+  }
+}

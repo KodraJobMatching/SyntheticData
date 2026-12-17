@@ -1,0 +1,56 @@
+{
+  "generated_from_mapping": "questionnaire_dimension_mapping.md",
+  "mapping_config_version": 1,
+  "seed": 20261217,
+  "ground_truth_read_only": "ground_truth.json",
+  "source_outputs": "out/",
+  "regenerated_outputs": "out_regenerated/",
+  "candidate_files": 306,
+  "job_files": 160,
+  "unique_job_ids": 150,
+  "mapped_dimensions": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D14",
+    "D15",
+    "D16"
+  ],
+  "unassessable_dimensions": [
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D17"
+  ],
+  "out_of_scope_dimensions": [
+    "D18"
+  ],
+  "out_of_scope_items": [
+    "OF35",
+    "OF36",
+    "OF37",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "missing_allowed_candidates": [
+    "cand_0302",
+    "cand_0303",
+    "cand_0304",
+    "cand_0305",
+    "cand_0306"
+  ],
+  "status": "valid",
+  "reports": [
+    "balance_report.json",
+    "balance_report.md",
+    "validation_report.json"
+  ]
+}

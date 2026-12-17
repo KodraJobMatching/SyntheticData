@@ -1,0 +1,72 @@
+{
+  "source_ground_truth": "out/ground_truth.json",
+  "ground_truth_sha256_before": "bddcc0309b666e09e29377284bbb92d0a95e0391bef76d2a54575fc30377da1b",
+  "ground_truth_sha256_after": "bddcc0309b666e09e29377284bbb92d0a95e0391bef76d2a54575fc30377da1b",
+  "ground_truth_unchanged": true,
+  "candidate_count": 306,
+  "job_file_count": 160,
+  "unique_job_id_count": 150,
+  "expected_candidate_count": 306,
+  "expected_job_file_count": 160,
+  "expected_unique_job_count": 150,
+  "schema_error_count": 0,
+  "range_or_scope_error_count": 0,
+  "errors": [],
+  "warnings": [],
+  "valid": true,
+  "missing_value_candidates": [
+    "cand_0302",
+    "cand_0303",
+    "cand_0304",
+    "cand_0305",
+    "cand_0306"
+  ],
+  "allowed_missing_candidates": [
+    "cand_0302",
+    "cand_0303",
+    "cand_0304",
+    "cand_0305",
+    "cand_0306"
+  ],
+  "required_complete_candidates": [
+    "cand_0301"
+  ],
+  "missing_rows": {
+    "cand_0302": [
+      "OF05",
+      "WH_D3_1",
+      "WH_D4_4",
+      "WH_D5_1",
+      "WH_D6_5"
+    ],
+    "cand_0303": [
+      "OF11",
+      "OF28",
+      "OF32",
+      "WH_D3_2",
+      "WH_D4_3"
+    ],
+    "cand_0304": [
+      "OF03",
+      "OF07",
+      "OF17",
+      "WH_D1_6",
+      "WH_D5_2"
+    ],
+    "cand_0305": [
+      "PC03",
+      "PC21",
+      "PC23",
+      "WH_D1_1",
+      "WH_D5_3"
+    ],
+    "cand_0306": [
+      "PC03",
+      "PC19",
+      "WH_D2_3",
+      "WH_D3_3",
+      "WH_D4_4"
+    ]
+  },
+  "cand_0301_null_rows": []
+}
