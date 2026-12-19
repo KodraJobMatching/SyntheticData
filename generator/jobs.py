@@ -534,8 +534,8 @@ def sample_workplace_value(rng, spec):
     kind = spec["kind"]
 
     if kind == "bool":
-        # Most workplaces have the basic facility, but not all.
-        return rng.random() < 0.75
+        p_true = float(spec.get("p_true", 0.75))
+        return rng.random() < p_true
 
     if kind == "num":
         low, high = spec["range"]
@@ -545,7 +545,17 @@ def sample_workplace_value(rng, spec):
             low,
             high,
             step=spec.get("step", 1),
+            scale=spec.get("scale", "lin"),
         )
+
+    if kind == "env_temp":
+        return sample_environmental_value(rng, spec.get("code", ""), spec)
+
+    if kind == "text":
+        options = spec.get("options") or [
+            "Adequate ventilation; no known air-quality concerns."
+        ]
+        return rng.choice(options)
 
     raise ValueError(f"Unsupported workplace kind: {kind}")
 
@@ -584,6 +594,8 @@ def build_workplace(seed, index, job_type, registry, cfg):
 
     unknown_rate = clip(unknown_rate, 0.0, 0.95)
 
+    known_values = {}
+
     for code, spec in items.items():
         applies_to = spec.get("applies", ["mobility", "office", "both"])
 
@@ -609,7 +621,23 @@ def build_workplace(seed, index, job_type, registry, cfg):
         }
 
         if not is_unknown:
-            item["value"] = sample_workplace_value(value_rng, spec)
+            value_spec = spec
+            ge_code = spec.get("ge_code")
+
+            if (
+                ge_code
+                and ge_code in known_values
+                and "range" in spec
+            ):
+                low, high = spec["range"]
+                ref_value = known_values[ge_code]
+
+                if isinstance(ref_value, (int, float)):
+                    low = min(max(low, ref_value), high)
+                    value_spec = {**spec, "range": [low, high]}
+
+            item["value"] = sample_workplace_value(value_rng, value_spec)
+            known_values[code] = item["value"]
             item["verification_level"] = weighted_choice(
                 verification_rng,
                 verification_weights,

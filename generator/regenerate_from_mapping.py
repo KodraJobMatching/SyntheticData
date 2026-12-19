@@ -28,6 +28,7 @@ import random
 import re
 import shutil
 import statistics
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Sequence, Tuple
@@ -48,10 +49,18 @@ try:
 except Exception:  # pragma: no cover
     Draft7Validator = None
 
+GENERATOR_DIR = Path(__file__).resolve().parent
+if str(GENERATOR_DIR) not in sys.path:
+    sys.path.insert(0, str(GENERATOR_DIR))
+
+from jobs import build_workplace  # noqa: E402
+
 
 ROOT = Path(__file__).resolve().parent.parent
 MAPPING_PATH = ROOT / "questionnaire_dimension_mapping.md"
 REGISTRY_PATH = ROOT / "registry" / "registry.yaml"
+ENV_CHECKLIST_PATH = ROOT / "registry" / "environment_checklist.json"
+REGISTRY_CONFIG_PATH = ROOT / "registry" / "config.yaml"
 SOURCE_OUT = ROOT / "out"
 SOURCE_CANDIDATES = SOURCE_OUT / "candidates"
 SOURCE_JOBS = SOURCE_OUT / "jobs"
@@ -438,6 +447,19 @@ def main() -> None:
     job_demand_specs = registry["job_demands"]
     constraints_le = registry["constraints_le"]
 
+    env_checklist = json_load(ENV_CHECKLIST_PATH)
+    workplace_items = {
+        item["code"]: item
+        for item in env_checklist["items"]
+    }
+    workplace_registry = {
+        "workplace_items": workplace_items,
+        "verification_weights": registry.get("verification_weights", {}),
+    }
+    workplace_cfg = (
+        yaml.safe_load(REGISTRY_CONFIG_PATH.read_text(encoding="utf-8")) or {}
+    )
+
     if not GROUND_TRUTH_PATH.exists():
         raise FileNotFoundError(GROUND_TRUTH_PATH)
     ground_truth_hash_before = sha256_file(GROUND_TRUTH_PATH)
@@ -465,6 +487,27 @@ def main() -> None:
         job_docs_by_id[doc["job_id"]].append(doc)
     latest_by_id = latest_jobs(job_docs_by_id)
     job_ids = sorted(latest_by_id)
+
+    # ------------------------------------------- 0) workplace facts
+    # Rebuild every job's workplace rows from the extracted environment
+    # checklist seed list (registry/environment_checklist.json). Versions of
+    # the same job share a job_id (and therefore the same index), so they get
+    # the same underlying workplace facts.
+    def job_index_from_id(job_id: str) -> int:
+        match = re.search(r"(\d+)$", str(job_id))
+        if not match:
+            raise ValueError(f"Cannot parse job index from job_id: {job_id}")
+        return int(match.group(1))
+
+    workplace_seed = cfg["seed"]
+    for doc in job_docs.values():
+        doc["workplace"] = build_workplace(
+            workplace_seed,
+            job_index_from_id(doc["job_id"]),
+            doc["job_type"],
+            workplace_registry,
+            workplace_cfg,
+        )
 
     def set_job_known_value(jid: str, code: str, new_value: Any) -> None:
         any_updated = False
@@ -1071,10 +1114,53 @@ def main() -> None:
         original = json_load(job_file_paths[fname])
         out = out_job_docs[fname]
         for k in original:
-            if k == "demands":
+            if k in ("demands", "workplace"):
                 continue
             if original[k] != out.get(k):
                 errors.append(f"Job {fname} changed non-demand field {k}")
+
+        # Workplace rows are rebuilt from registry/environment_checklist.json.
+        workplace_rows = out.get("workplace", [])
+        workplace_codes = [row.get("item_code") for row in workplace_rows]
+        if len(workplace_codes) != len(set(workplace_codes)):
+            errors.append(f"Job {fname} duplicate workplace item codes")
+        for row in workplace_rows:
+            wcode = row.get("item_code")
+            spec = workplace_items.get(wcode)
+            if spec is None:
+                errors.append(f"Job {fname} workplace code not in checklist: {wcode}")
+                continue
+            if row.get("unit") != spec.get("unit"):
+                errors.append(f"Job {fname} workplace {wcode} wrong unit: {row.get('unit')}")
+            if row.get("value_state") not in ("known", "unknown"):
+                errors.append(f"Job {fname} workplace {wcode} invalid value_state")
+            if row.get("value_state") == "unknown":
+                if row.get("value") is not None:
+                    errors.append(f"Job {fname} unknown workplace {wcode} has non-null value")
+                continue
+            val = row.get("value")
+            kind = spec.get("kind")
+            if kind == "num":
+                if isinstance(val, bool) or not isinstance(val, (int, float)):
+                    errors.append(f"Job {fname} workplace {wcode} non-numeric value: {val}")
+                else:
+                    lo, hi = spec["range"]
+                    if not (float(lo) <= float(val) <= float(hi)):
+                        errors.append(f"Job {fname} workplace {wcode} out of range: {val}")
+            elif kind == "bool":
+                if not isinstance(val, bool):
+                    errors.append(f"Job {fname} workplace {wcode} non-boolean value: {val}")
+            elif kind == "env_temp":
+                if not (
+                    isinstance(val, dict)
+                    and isinstance(val.get("lowest"), (int, float))
+                    and isinstance(val.get("highest"), (int, float))
+                    and val["lowest"] <= val["highest"]
+                ):
+                    errors.append(f"Job {fname} workplace {wcode} invalid temperature pair: {val}")
+            elif kind == "text":
+                if not isinstance(val, str) or not val.strip():
+                    errors.append(f"Job {fname} workplace {wcode} invalid text value: {val}")
         if len(original["demands"]) != len(out["demands"]):
             errors.append(f"Job {fname} demand row count changed")
             continue

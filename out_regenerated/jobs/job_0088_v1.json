@@ -191,12 +191,76 @@
   ],
   "workplace": [
     {
-      "item_code": "E09",
+      "item_code": "E01",
+      "value_state": "known",
+      "value": 1020,
+      "unit": "mm",
+      "verification_level": "evidenced",
+      "measured_at": "2025-08-16"
+    },
+    {
+      "item_code": "E02",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "third_party_audited",
+      "measured_at": "2025-02-09"
+    },
+    {
+      "item_code": "E03",
       "value_state": "known",
       "value": true,
       "unit": null,
       "verification_level": "self_reported",
-      "measured_at": "2025-07-01"
+      "measured_at": "2024-06-05"
+    },
+    {
+      "item_code": "E04",
+      "value_state": "known",
+      "value": 13,
+      "unit": "percent",
+      "verification_level": "self_reported",
+      "measured_at": "2025-03-17"
+    },
+    {
+      "item_code": "E05",
+      "value_state": "unknown",
+      "value": null,
+      "unit": "mm",
+      "verification_level": null,
+      "measured_at": null
+    },
+    {
+      "item_code": "E06",
+      "value_state": "known",
+      "value": 1130,
+      "unit": "mm",
+      "verification_level": "evidenced",
+      "measured_at": "2025-02-07"
+    },
+    {
+      "item_code": "E07",
+      "value_state": "known",
+      "value": 92,
+      "unit": "N",
+      "verification_level": "third_party_audited",
+      "measured_at": "2025-01-09"
+    },
+    {
+      "item_code": "E08",
+      "value_state": "known",
+      "value": 1660,
+      "unit": "mm",
+      "verification_level": "self_reported",
+      "measured_at": "2025-06-23"
+    },
+    {
+      "item_code": "E09",
+      "value_state": "known",
+      "value": false,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2025-11-25"
     },
     {
       "item_code": "E10",
@@ -204,15 +268,15 @@
       "value": true,
       "unit": null,
       "verification_level": "self_reported",
-      "measured_at": "2025-03-27"
+      "measured_at": "2024-01-11"
     },
     {
       "item_code": "E11",
       "value_state": "known",
-      "value": 100,
+      "value": 115,
       "unit": "m",
       "verification_level": "self_reported",
-      "measured_at": "2024-03-11"
+      "measured_at": "2025-04-19"
     },
     {
       "item_code": "E12",
@@ -221,6 +285,73 @@
       "unit": null,
       "verification_level": null,
       "measured_at": null
+    },
+    {
+      "item_code": "E13",
+      "value_state": "unknown",
+      "value": null,
+      "unit": null,
+      "verification_level": null,
+      "measured_at": null
+    },
+    {
+      "item_code": "E14",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2024-08-20"
+    },
+    {
+      "item_code": "E15",
+      "value_state": "known",
+      "value": 76,
+      "unit": "dB(A)",
+      "verification_level": "third_party_audited",
+      "measured_at": "2025-09-08"
+    },
+    {
+      "item_code": "E16",
+      "value_state": "unknown",
+      "value": null,
+      "unit": "dB(A)",
+      "verification_level": null,
+      "measured_at": null
+    },
+    {
+      "item_code": "E17",
+      "value_state": "known",
+      "value": 950,
+      "unit": "lux",
+      "verification_level": "evidenced",
+      "measured_at": "2025-11-16"
+    },
+    {
+      "item_code": "E18",
+      "value_state": "known",
+      "value": false,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2024-05-01"
+    },
+    {
+      "item_code": "E19",
+      "value_state": "known",
+      "value": {
+        "lowest": 26.1,
+        "highest": 36.9
+      },
+      "unit": "°C",
+      "verification_level": "third_party_audited",
+      "measured_at": "2024-09-13"
+    },
+    {
+      "item_code": "E21",
+      "value_state": "known",
+      "value": "Odour or fumes reported near loading/kitchen area.",
+      "unit": null,
+      "verification_level": "evidenced",
+      "measured_at": "2024-09-12"
     }
   ]
 }

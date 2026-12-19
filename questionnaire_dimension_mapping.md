@@ -12,14 +12,14 @@ This document is the source-of-truth mapping used by `generator/regenerate_from_
 | `shared_dimension_taxonomy_m2.md` | M2 dimension definitions (`D01–D17` are modeled; `D18` is out of scope). |
 | `registry/registry.yaml` | Existing units, ranges, steps, directions, constraints, and option vocabularies. |
 | `out/ground_truth.json` | **Read-only reference** from past occupations and personas. It is never modified. Its complete candidate `true_values` are used as the baseline for unmapped capability items, and its job `intensity_levels` are used when resampling job scalar demands. Regenerated values do not need to preserve `ground_truth.json` truth values. |
-| `out/candidates/*.json`, `out/jobs/*.json` | Structural skeletons for IDs, categories, skills, CV text, job text, demand rows, and workplace rows. |
+| `out/candidates/*.json`, `out/jobs/*.json` | Structural skeletons for IDs, categories, skills, CV text, job text, and demand rows. Job `workplace` rows are rebuilt from `registry/environment_checklist.json`. |
 
 ### Explicitly skipped / out of scope
 
 - **Office Q36–Q38** (`OF35–OF37` equivalents) are **not added**. The existing office code universe stops at `OF34`.
 - **WHODAS H1–H3** are **not added**. The existing WHODAS code universe is `WH_D1_1–WH_D6_8`.
 - **M2 `D18`** is **not added**. The existing M2 dimension universe is `D01–D17`.
-- No new capability codes, dimension codes, workplace codes, demand rows, or capability rows are introduced. Only values in the existing rows/fields are changed.
+- No new capability codes, dimension codes, demand rows, or capability rows are introduced. Job `workplace` rows are rebuilt from the full E01–E28 environment checklist (`registry/environment_checklist.json`), superseding the earlier 10-code workplace subset. Other values in existing rows/fields are changed in place.
 - `PC24` is retained as the existing supplemental item. **PC24 is not in `questions/physical_capabilities.md`**; it is a supplemental standing-tolerance item already present in the candidate schema and registry. It is used here as the candidate evidence for `D05`.
 - `H1–H3` and `OF35–OF37` remain allowed by the candidate schema but are not emitted.
 
@@ -160,7 +160,7 @@ Job functional values that are regenerated for the controlled design:
 
 - Scalar `D01`, `D02`, `D04`, `D05`, `D06`, `D07` known values are resampled within the registry range using the read-only `ground_truth.json` job `intensity_levels` as the level reference, preserving row existence, units, unknown states, frequency/duration metadata, and version relationships. `D06` may additionally be adjusted through the same range to meet the scalar balance target after candidate capacities are derived from `OF01`/`PC24`.
 - `D08` known booleans are reassigned across known jobs (same count of known vs unknown rows and same duplicate-version relationship) to meet the boolean target given candidates' step-free needs.
-- Non-scalar job option sets (`D03`, `D14`, `D15`, `D16`, `D17`), unassessable environment dimensions (`D09–D13`), and workplace items are retained from the reference job files; candidate top-level option sets are regenerated to produce the set-dimension distributions.
+- Non-scalar job option sets (`D03`, `D14`, `D15`, `D16`, `D17`) and unassessable environment dimensions (`D09–D13`) are retained from the reference job files; candidate top-level option sets are regenerated to produce the set-dimension distributions. Job `workplace` rows are regenerated from the full E01–E28 environment checklist (`registry/environment_checklist.json`).
 
 Candidate functional values that are regenerated:
 
@@ -306,5 +306,5 @@ out_of_scope_items: [OF35, OF36, OF37, H1, H2, H3]
 - The generator writes only to `out_regenerated/` and never writes to `out/` or `out/ground_truth.json`.
 - Original `out/` files remain the baseline for comparison.
 - Each regenerated candidate keeps the same `candidate_id`, category, disability, skills, CV text, preferences, at-needs list, and item-code row set/order. Only functional capability values/methods/units and the mapped top-level functional option arrays are changed.
-- Each regenerated job file keeps the same `job_id`, version, status, type, title, summary, description, work mode, location, skills, demand-row codes/states/metadata, and workplace rows. Only the functional demand values described in Section 4 are changed.
+- Each regenerated job file keeps the same `job_id`, version, status, type, title, summary, description, work mode, location, skills, and demand-row codes/states/metadata. Its `workplace` rows are rebuilt from the E01–E28 environment checklist (`registry/environment_checklist.json`). Only the functional demand values described in Section 4 are changed otherwise.
 - Validation checks the existing JSON schemas, ID/file counts, allowed codes, ranges, units, directions, within-person constraints, missingness policy, target balance tolerance, and that `out/ground_truth.json` is byte-for-byte unchanged.

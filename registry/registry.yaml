@@ -150,19 +150,42 @@ job_demands:
   D16: {name: "How instructions are given", kind: multi, unit: null, options: {written: 0.7, plain_language: 0.4, stepwise: 0.5, visual: 0.4, verbal: 0.8}, applies: [mobility, office, both], p_unknown: 0.12, p_essential: 0.30}
   D17: {name: "Flexibility offered", kind: multi, unit: null, options: {flexible_hours: 0.35, remote: 0.2, hybrid: 0.15, scheduled_breaks: 0.6, part_time: 0.25}, applies: [mobility, office, both], p_unknown: 0.10, p_essential: 0.0}
 
-# Workplace facts (E codes). M2 only named E06 (in its example), E09-E14, E20 and E22-E28.
-# The meanings below are ASSUMED. Confirm with M2.
+# Workplace facts (E codes). Extracted from the M2 Section 5.1 environment checklist
+# seed list (see registry/environment_checklist.json for the full item table).
+# 'dimension' links the item to an environment job dimension (D07-D13) or 'info'
+# (stored/shown only, no comparator in this version).
+# Generation ranges/steps/p_true below are assumptions, not jurisdiction limits.
+# Mapping note: E22-E28 has 8 ergonomic descriptors for 7 codes; this registry joins
+# "AT space, device footprint" into E26 and puts seat adjustable/monitor mount at E27/E28.
 workplace_items:
-  E09: {name: "Elevator available", kind: bool, applies: [mobility, both]}
-  E10: {name: "Accessible restroom available", kind: bool, applies: [mobility, office, both]}
-  E11: {name: "Distance to accessible restroom", kind: num, unit: m, range: [5, 150], step: 5, applies: [mobility, office, both]}
-  E12: {name: "Accessible emergency exit", kind: bool, applies: [mobility, office, both]}
-  E20: {name: "Quiet space available", kind: bool, applies: [office, both]}
-  E22: {name: "Desk height minimum", kind: num, unit: mm, range: [600, 740], step: 10, applies: [office, both]}
-  E23: {name: "Desk height maximum", kind: num, unit: mm, range: [740, 1200], step: 10, applies: [office, both]}
-  E24: {name: "Knee clearance", kind: num, unit: mm, range: [450, 700], step: 10, applies: [office, both]}
-  E26: {name: "Adjustable seat", kind: bool, applies: [office, both]}
-  E27: {name: "Monitor mount", kind: bool, applies: [office, both]}
+  E01: {name: "Entrance clear width", kind: num, unit: mm, range: [700, 1200], step: 5, dimension: D09, applies: [mobility, office, both]}
+  E02: {name: "Step-free entrance", kind: bool, p_true: 0.6, dimension: D08, applies: [mobility, office, both]}
+  E03: {name: "Step-free route to workstation", kind: bool, p_true: 0.55, dimension: D08, applies: [mobility, office, both]}
+  E04: {name: "Ramp slope", kind: num, unit: percent, range: [0, 15], step: 0.5, dimension: D08, applies: [mobility, office, both]}
+  E05: {name: "Ramp clear width", kind: num, unit: mm, range: [700, 1500], step: 5, dimension: D09, applies: [mobility, office, both]}
+  E06: {name: "Corridor clear width", kind: num, unit: mm, range: [700, 2000], step: 10, dimension: D09, applies: [mobility, office, both]}
+  E07: {name: "Door opening force", kind: num, unit: N, range: [10, 100], step: 1, dimension: info, applies: [mobility, office, both]}
+  E08: {name: "Turning space", kind: num, unit: mm, range: [1000, 1800], step: 10, dimension: D10, applies: [mobility, office, both]}
+  E09: {name: "Elevator available", kind: bool, p_true: 0.75, dimension: D08, applies: [mobility, both]}
+  E10: {name: "Accessible restroom", kind: bool, p_true: 0.75, dimension: info, applies: [mobility, office, both]}
+  E11: {name: "Restroom distance from workstation", kind: num, unit: m, range: [5, 150], step: 5, dimension: D07, applies: [mobility, office, both]}
+  E12: {name: "Accessible parking", kind: bool, p_true: 0.55, dimension: info, applies: [mobility, both]}
+  E13: {name: "Tactile / Braille signage", kind: bool, p_true: 0.45, dimension: info, applies: [mobility, office, both]}
+  E14: {name: "Accessible emergency egress", kind: bool, p_true: 0.7, dimension: info, applies: [mobility, office, both]}
+  E15: {name: "Noise, typical", kind: num, unit: "dB(A)", range: [35, 80], step: 1, dimension: D11, applies: [mobility, office, both]}
+  E16: {name: "Noise, peak", kind: num, unit: "dB(A)", range: [45, 110], step: 1, ge_code: E15, dimension: D11, applies: [mobility, office, both]}
+  E17: {name: "Illuminance", kind: num, unit: lux, range: [150, 1000], step: 50, dimension: D12, applies: [mobility, office, both]}
+  E18: {name: "Glare control available", kind: bool, p_true: 0.55, dimension: D12, applies: [mobility, office, both]}
+  E19: {name: "Temperature, min and max", kind: env_temp, unit: "°C", dimension: D13, applies: [mobility, office, both]}
+  E20: {name: "Quiet space available", kind: bool, p_true: 0.6, dimension: info, applies: [office, both]}
+  E21: {name: "Air quality note", kind: text, dimension: info, options: ["Adequate ventilation; no known air-quality concerns.", "Ventilation limited in some work areas; occasional dust noted.", "Air conditioning and filtration in place; air quality acceptable.", "Odour or fumes reported near loading/kitchen area."], applies: [mobility, office, both]}
+  E22: {name: "Desk height minimum", kind: num, unit: mm, range: [600, 740], step: 10, dimension: info, applies: [office, both]}
+  E23: {name: "Desk height maximum", kind: num, unit: mm, range: [740, 1200], step: 10, dimension: info, applies: [office, both]}
+  E24: {name: "Knee clearance", kind: num, unit: mm, range: [450, 700], step: 10, dimension: info, applies: [office, both]}
+  E25: {name: "Reach", kind: num, unit: mm, range: [400, 800], step: 10, dimension: info, applies: [office, both]}
+  E26: {name: "AT space / device footprint", kind: num, unit: mm, range: [600, 1200], step: 10, dimension: info, applies: [office, both]}
+  E27: {name: "Seat adjustable", kind: bool, p_true: 0.6, dimension: info, applies: [office, both]}
+  E28: {name: "Monitor mount", kind: bool, p_true: 0.55, dimension: info, applies: [office, both]}
 
 verification_weights: {self_reported: 0.6, evidenced: 0.25, third_party_audited: 0.10, community_confirmed: 0.05}
 

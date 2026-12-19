@@ -188,36 +188,167 @@
   ],
   "workplace": [
     {
+      "item_code": "E01",
+      "value_state": "known",
+      "value": 1015,
+      "unit": "mm",
+      "verification_level": "self_reported",
+      "measured_at": "2024-07-02"
+    },
+    {
+      "item_code": "E02",
+      "value_state": "known",
+      "value": false,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2024-08-07"
+    },
+    {
+      "item_code": "E03",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2025-11-25"
+    },
+    {
+      "item_code": "E04",
+      "value_state": "unknown",
+      "value": null,
+      "unit": "percent",
+      "verification_level": null,
+      "measured_at": null
+    },
+    {
+      "item_code": "E05",
+      "value_state": "known",
+      "value": 1475,
+      "unit": "mm",
+      "verification_level": "evidenced",
+      "measured_at": "2024-03-03"
+    },
+    {
+      "item_code": "E06",
+      "value_state": "known",
+      "value": 1560,
+      "unit": "mm",
+      "verification_level": "self_reported",
+      "measured_at": "2024-08-28"
+    },
+    {
+      "item_code": "E07",
+      "value_state": "known",
+      "value": 20,
+      "unit": "N",
+      "verification_level": "evidenced",
+      "measured_at": "2024-08-15"
+    },
+    {
+      "item_code": "E08",
+      "value_state": "known",
+      "value": 1500,
+      "unit": "mm",
+      "verification_level": "self_reported",
+      "measured_at": "2024-12-05"
+    },
+    {
       "item_code": "E09",
       "value_state": "known",
       "value": true,
       "unit": null,
       "verification_level": "third_party_audited",
-      "measured_at": "2024-10-16"
+      "measured_at": "2025-04-14"
     },
     {
       "item_code": "E10",
       "value_state": "known",
       "value": true,
       "unit": null,
-      "verification_level": "self_reported",
-      "measured_at": "2025-08-20"
+      "verification_level": "evidenced",
+      "measured_at": "2025-11-20"
     },
     {
       "item_code": "E11",
       "value_state": "known",
-      "value": 85,
+      "value": 5,
       "unit": "m",
-      "verification_level": "self_reported",
-      "measured_at": "2024-05-01"
+      "verification_level": "evidenced",
+      "measured_at": "2025-12-05"
     },
     {
       "item_code": "E12",
-      "value_state": "unknown",
-      "value": null,
+      "value_state": "known",
+      "value": true,
       "unit": null,
-      "verification_level": null,
-      "measured_at": null
+      "verification_level": "self_reported",
+      "measured_at": "2025-08-25"
+    },
+    {
+      "item_code": "E13",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2024-10-25"
+    },
+    {
+      "item_code": "E14",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2025-03-03"
+    },
+    {
+      "item_code": "E15",
+      "value_state": "known",
+      "value": 75,
+      "unit": "dB(A)",
+      "verification_level": "evidenced",
+      "measured_at": "2025-11-12"
+    },
+    {
+      "item_code": "E16",
+      "value_state": "known",
+      "value": 86,
+      "unit": "dB(A)",
+      "verification_level": "self_reported",
+      "measured_at": "2025-01-25"
+    },
+    {
+      "item_code": "E17",
+      "value_state": "known",
+      "value": 850,
+      "unit": "lux",
+      "verification_level": "self_reported",
+      "measured_at": "2024-10-02"
+    },
+    {
+      "item_code": "E18",
+      "value_state": "known",
+      "value": false,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2025-07-27"
+    },
+    {
+      "item_code": "E19",
+      "value_state": "known",
+      "value": {
+        "lowest": 11.9,
+        "highest": 36.3
+      },
+      "unit": "°C",
+      "verification_level": "self_reported",
+      "measured_at": "2025-05-26"
+    },
+    {
+      "item_code": "E21",
+      "value_state": "known",
+      "value": "Odour or fumes reported near loading/kitchen area.",
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2025-12-01"
     }
   ]
 }

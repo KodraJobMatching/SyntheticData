@@ -169,7 +169,87 @@
   ],
   "workplace": [
     {
+      "item_code": "E01",
+      "value_state": "known",
+      "value": 710,
+      "unit": "mm",
+      "verification_level": "self_reported",
+      "measured_at": "2024-07-01"
+    },
+    {
+      "item_code": "E02",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2024-02-08"
+    },
+    {
+      "item_code": "E03",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2024-03-20"
+    },
+    {
+      "item_code": "E04",
+      "value_state": "known",
+      "value": 1.5,
+      "unit": "percent",
+      "verification_level": "self_reported",
+      "measured_at": "2024-02-10"
+    },
+    {
+      "item_code": "E05",
+      "value_state": "known",
+      "value": 1180,
+      "unit": "mm",
+      "verification_level": "third_party_audited",
+      "measured_at": "2025-04-04"
+    },
+    {
+      "item_code": "E06",
+      "value_state": "known",
+      "value": 810,
+      "unit": "mm",
+      "verification_level": "community_confirmed",
+      "measured_at": "2024-04-17"
+    },
+    {
+      "item_code": "E07",
+      "value_state": "unknown",
+      "value": null,
+      "unit": "N",
+      "verification_level": null,
+      "measured_at": null
+    },
+    {
+      "item_code": "E08",
+      "value_state": "known",
+      "value": 1170,
+      "unit": "mm",
+      "verification_level": "community_confirmed",
+      "measured_at": "2024-11-30"
+    },
+    {
       "item_code": "E10",
+      "value_state": "known",
+      "value": false,
+      "unit": null,
+      "verification_level": "third_party_audited",
+      "measured_at": "2024-05-25"
+    },
+    {
+      "item_code": "E11",
+      "value_state": "unknown",
+      "value": null,
+      "unit": "m",
+      "verification_level": null,
+      "measured_at": null
+    },
+    {
+      "item_code": "E13",
       "value_state": "unknown",
       "value": null,
       "unit": null,
@@ -177,68 +257,127 @@
       "measured_at": null
     },
     {
-      "item_code": "E11",
-      "value_state": "known",
-      "value": 65,
-      "unit": "m",
-      "verification_level": "third_party_audited",
-      "measured_at": "2024-01-08"
-    },
-    {
-      "item_code": "E12",
+      "item_code": "E14",
       "value_state": "known",
       "value": true,
       "unit": null,
       "verification_level": "self_reported",
-      "measured_at": "2025-05-11"
+      "measured_at": "2024-09-12"
+    },
+    {
+      "item_code": "E15",
+      "value_state": "known",
+      "value": 77,
+      "unit": "dB(A)",
+      "verification_level": "evidenced",
+      "measured_at": "2025-08-21"
+    },
+    {
+      "item_code": "E16",
+      "value_state": "known",
+      "value": 107,
+      "unit": "dB(A)",
+      "verification_level": "self_reported",
+      "measured_at": "2024-06-19"
+    },
+    {
+      "item_code": "E17",
+      "value_state": "known",
+      "value": 600,
+      "unit": "lux",
+      "verification_level": "third_party_audited",
+      "measured_at": "2025-06-28"
+    },
+    {
+      "item_code": "E18",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "self_reported",
+      "measured_at": "2025-01-05"
+    },
+    {
+      "item_code": "E19",
+      "value_state": "known",
+      "value": {
+        "lowest": 22.3,
+        "highest": 33.5
+      },
+      "unit": "°C",
+      "verification_level": "self_reported",
+      "measured_at": "2025-02-07"
     },
     {
       "item_code": "E20",
       "value_state": "known",
-      "value": false,
+      "value": true,
       "unit": null,
-      "verification_level": "third_party_audited",
-      "measured_at": "2025-12-07"
+      "verification_level": "community_confirmed",
+      "measured_at": "2025-06-24"
+    },
+    {
+      "item_code": "E21",
+      "value_state": "known",
+      "value": "Adequate ventilation; no known air-quality concerns.",
+      "unit": null,
+      "verification_level": "evidenced",
+      "measured_at": "2025-06-25"
     },
     {
       "item_code": "E22",
       "value_state": "known",
-      "value": 650,
+      "value": 700,
       "unit": "mm",
-      "verification_level": "third_party_audited",
-      "measured_at": "2024-12-08"
+      "verification_level": "evidenced",
+      "measured_at": "2024-12-03"
     },
     {
       "item_code": "E23",
-      "value_state": "known",
-      "value": 1000,
+      "value_state": "unknown",
+      "value": null,
       "unit": "mm",
-      "verification_level": "community_confirmed",
-      "measured_at": "2024-07-16"
+      "verification_level": null,
+      "measured_at": null
     },
     {
       "item_code": "E24",
-      "value_state": "known",
-      "value": 690,
+      "value_state": "unknown",
+      "value": null,
       "unit": "mm",
-      "verification_level": "self_reported",
-      "measured_at": "2025-04-18"
+      "verification_level": null,
+      "measured_at": null
+    },
+    {
+      "item_code": "E25",
+      "value_state": "known",
+      "value": 430,
+      "unit": "mm",
+      "verification_level": "evidenced",
+      "measured_at": "2025-11-04"
     },
     {
       "item_code": "E26",
       "value_state": "known",
-      "value": true,
-      "unit": null,
-      "verification_level": "third_party_audited",
-      "measured_at": "2024-05-07"
+      "value": 760,
+      "unit": "mm",
+      "verification_level": "self_reported",
+      "measured_at": "2024-01-15"
     },
     {
       "item_code": "E27",
       "value_state": "known",
-      "value": false,
+      "value": true,
       "unit": null,
       "verification_level": "evidenced",
-      "measured_at": "2025-07-10"
+      "measured_at": "2025-04-20"
+    },
+    {
+      "item_code": "E28",
+      "value_state": "known",
+      "value": true,
+      "unit": null,
+      "verification_level": "third_party_audited",
+      "measured_at": "2024-09-18"
     }
   ]
 }

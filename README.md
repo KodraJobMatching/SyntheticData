@@ -19,6 +19,7 @@ To work with the generated data, the following folders and files should be refer
 | `schemas/job_m2.json` | Defines the structure and validation rules for job records. |
 | `schemas/candidate_v0_2.json` | Defines the structure and validation rules for candidate records. |
 | `registry/registry.yaml` | Explains the item codes used for candidate capabilities, job demands, and workplace requirements. |
+| `registry/environment_checklist.json` | Full E01–E28 environment checklist seed list used to generate job `workplace` rows. |
 | `registry/job_templates.yaml` | Contains occupation templates and skill references used during generation. |
 
 **The most important supporting file is `registry/registry.yaml`.** It provides the definitions needed to interpret the structured codes in the candidate and job records. Do not assume the meaning of an item code without checking the registry.
@@ -63,7 +64,7 @@ Job demand and workplace codes must be interpreted using `registry/registry.yaml
 
 In particular:
 - `D01–D17`: Job demand items.
-- `E09–E27`: Workplace-related items.
+- `E01–E28`: Environment checklist / workplace items (see `registry/environment_checklist.json`).
 
 Refer to the registry for the exact definition of each item.
 
